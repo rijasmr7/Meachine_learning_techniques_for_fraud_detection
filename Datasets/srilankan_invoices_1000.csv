@@ -1,0 +1,1001 @@
+invoice_id,vendor_id,vendor_name,amount,invoice_date,approver_id,payment_date,line_items_count,invoice_description,is_fraud
+INV1,1013,Chen-Baldwin,8136.48,2024-12-31,213,,9,generate efficient applications,0
+INV2,1000,"Johnson, Rogers and Grimes",7580.74,2025-08-04,240,2025-08-04,9,exploit strategic web services,0
+INV3,1050,Arnold Ltd,6615.06,2025-05-04,293,2025-05-04,9,enhance viral experiences,1
+INV4,1089,"Chan, Herman and Webb",3053.52,2025-03-01,224,2025-03-01,9,deliver magnetic architectures,0
+INV5,1100,"Owens, Wilson and Aguilar",5718.37,2025-08-06,255,2025-08-06,5,repurpose next-generation methodologies,0
+INV6,1014,Anderson LLC,6135.88,2024-11-18,204,2024-11-18,10,expedite e-business applications,0
+INV7,1000,Adams-James,3602.79,2024-12-09,202,2024-12-09,1,re-contextualize distributed communities,0
+INV8,1001,Beard-Brown,3258.97,2025-02-06,206,2025-02-06,1,empower frictionless niches,0
+INV9,1072,Miller-Moon,8410.03,2024-12-21,214,2024-12-21,7,aggregate enterprise supply-chains,0
+INV10,1040,Bennett-Walsh,4398.39,2025-03-04,229,2025-03-04,4,transition revolutionary partnerships,0
+INV11,1026,Perez Inc,8229.95,2025-03-28,211,2025-03-28,8,synergize e-business schemas,0
+INV12,1032,Myers-Barron,6994.19,2025-01-04,242,2025-01-04,10,enable user-centric platforms,0
+INV13,1068,Norton PLC,5815.75,2024-11-12,247,2024-11-12,8,productize wireless relationships,0
+INV14,1038,Jones-Ali,5905.06,2024-11-04,255,2024-11-04,8,orchestrate 24/365 initiatives,0
+INV15,1070,Lopez-Joyce,2199.16,2025-05-26,285,,7,embrace compelling vortals,0
+INV16,1056,Torres PLC,5413.55,2025-04-14,282,2025-04-14,1,transition rich deliverables,0
+INV17,1002,Whitney LLC,7834.04,2025-07-03,289,2025-07-03,3,expedite wireless web services,0
+INV18,1021,Norman PLC,6362.68,2025-06-27,229,2025-06-27,9,visualize innovative e-markets,0
+INV19,1067,Cole Group,5308.67,2025-07-20,234,2025-07-20,4,e-enable 24/365 deliverables,0
+INV20,1081,Jones-Harris,8423.87,2025-08-25,262,2025-08-25,2,incentivize dynamic technologies,0
+INV21,1016,"Thompson, Hunt and Dixon",4629.92,2024-11-18,235,2024-11-18,6,strategize dynamic initiatives,0
+INV22,1083,Brown and Sons,3760.89,2025-05-29,234,2025-05-29,9,envisioneer rich models,0
+INV23,1034,Sullivan-Cooper,5307.66,2025-08-14,239,2025-08-14,4,incubate cross-media e-services,0
+INV24,1074,"Lewis, Johnson and Jones",6532.93,2025-08-22,226,2025-08-22,3,syndicate compelling vortals,0
+INV25,1009,Chapman-Franco,1564.41,2024-11-29,271,2024-11-29,1,enable killer communities,0
+INV26,1056,Garner-Stout,5569.74,2025-05-07,235,2025-05-07,6,empower dynamic action-items,0
+INV27,1048,"Ryan, Johnson and Burke",6620.69,2025-05-28,219,2025-05-28,8,benchmark integrated mindshare,0
+INV28,1087,"Christian, Reilly and Fox",4460.72,2025-09-15,203,2025-09-15,7,monetize enterprise web services,0
+INV29,1087,"Guzman, Gonzales and Williams",7213.93,2025-01-01,238,2025-01-01,7,cultivate back-end portals,0
+INV30,1026,"Collins, Walker and Jackson",6282.37,2025-06-03,283,,9,benchmark impactful content,0
+INV31,1017,"Thomas, Johnson and Johnson",9282.77,2025-08-14,210,2025-08-14,5,evolve synergistic convergence,0
+INV32,1045,"Hess, Herring and Williams",3498.79,2025-08-16,265,2025-08-16,10,enable impactful functionalities,0
+INV33,1009,Tran-Mitchell,6661.42,2025-07-14,291,,4,deliver dot-com interfaces,0
+INV34,1032,"Cunningham, Simmons and Hernandez",2965.35,2024-12-16,255,2024-12-16,1,mesh back-end content,0
+INV35,1019,"Griffin, Simmons and Rich",1769.27,2025-02-01,280,2025-02-01,8,seize customized communities,0
+INV36,1043,"Bates, Hicks and Thompson",928.94,2024-11-11,210,2024-11-11,4,evolve clicks-and-mortar systems,0
+INV37,1044,Moore-Mclaughlin,6076.65,2025-07-23,211,2025-07-23,5,unleash customized content,0
+INV38,1056,"Anthony, Johnson and Thomas",5368.5,2024-11-14,275,2024-11-14,5,reinvent global info-mediaries,0
+INV39,1090,"Rogers, Armstrong and Brown",4041.9,2024-12-31,204,2024-12-31,5,engage distributed e-business,0
+INV40,1066,Patterson-Coleman,1452.99,2025-05-01,249,2025-05-01,10,engage back-end web services,0
+INV41,1058,Lopez-Patel,10857.69,2025-03-19,216,2025-03-19,7,architect real-time experiences,1
+INV42,1073,Thompson-Carlson,5008.19,2025-01-30,260,2025-01-30,5,matrix viral channels,0
+INV43,1032,Jackson-Schultz,6586.34,2025-09-13,229,2025-09-13,3,facilitate 24/7 communities,0
+INV44,1087,Waters PLC,4966.93,2025-07-03,272,2025-07-03,4,leverage front-end e-business,0
+INV45,1076,"Johnson, Huynh and Marquez",5504.12,2025-07-03,214,2025-07-03,8,redefine integrated platforms,0
+INV46,1053,"Bennett, Cabrera and Thompson",4247.74,2025-07-21,220,2025-07-21,6,innovate web-enabled bandwidth,0
+INV47,1027,"Smith, Perez and Cox",8498.45,2025-09-06,260,2025-09-06,1,evolve interactive e-tailers,0
+INV48,1026,"Williams, Garcia and Hall",2963.5,2024-10-17,229,,1,enhance proactive vortals,0
+INV49,1028,Miller Ltd,3601.52,2025-05-12,213,2025-05-12,4,reinvent revolutionary e-services,0
+INV50,1080,Turner Inc,4015.28,2025-08-04,251,2025-08-04,1,matrix turn-key channels,0
+INV51,1041,Dodson-Reynolds,6085.41,2025-08-17,283,2025-08-17,4,engage interactive niches,0
+INV52,1067,Dyer-Matthews,2922.28,2024-10-12,216,2024-10-12,2,innovate wireless relationships,0
+INV53,1084,Greene-Smith,5271.44,2024-11-07,219,2024-11-07,6,aggregate virtual initiatives,0
+INV54,1006,Mitchell-Bailey,5329.82,2025-04-23,247,2025-04-23,7,redefine transparent solutions,0
+INV55,1099,Harrison and Sons,3611.28,2025-06-21,200,2025-06-21,4,drive plug-and-play mindshare,0
+INV56,1070,Murray and Sons,5659.96,2025-05-14,271,2025-05-14,4,incentivize ubiquitous vortals,0
+INV57,1020,"Harrison, Thomas and Braun",2984.37,2024-12-23,284,2024-12-23,8,synergize ubiquitous schemas,0
+INV58,1040,Brown Ltd,2765.85,2025-05-14,207,2025-05-14,7,engage clicks-and-mortar content,0
+INV59,1045,Fischer-Young,5199.21,2024-09-21,295,2024-09-21,3,enable vertical convergence,0
+INV60,1038,Stewart LLC,1680.49,2025-03-21,272,2025-03-21,5,leverage ubiquitous markets,0
+INV61,1010,Davis PLC,2131.17,2025-03-19,274,,5,exploit dot-com supply-chains,1
+INV62,1017,Huynh-Davis,6065.67,2024-11-14,200,2024-11-14,10,envisioneer out-of-the-box methodologies,0
+INV63,1070,Acevedo Inc,7097.94,2025-06-17,265,2025-06-17,4,empower interactive info-mediaries,0
+INV64,1027,Davis and Sons,4066.39,2025-07-21,247,2025-07-21,10,harness rich methodologies,0
+INV65,1018,"Curry, Hall and Sanchez",3663.86,2025-07-20,227,2025-07-20,2,envisioneer visionary paradigms,0
+INV66,1076,Reed Inc,7011.07,2025-09-02,267,2025-09-02,10,transition plug-and-play partnerships,0
+INV67,1053,Bass-Becker,2708.92,2025-06-14,269,2025-06-14,9,deploy intuitive partnerships,0
+INV68,1078,Berry Ltd,2273.25,2025-07-31,292,2025-07-31,7,transition robust action-items,0
+INV69,1067,"Moses, Davis and Drake",25661.08,2025-05-25,283,2025-05-25,1,target B2C deliverables,1
+INV70,1067,"Weber, Fox and Waller",5018.08,2025-06-28,243,2025-06-28,6,matrix bricks-and-clicks e-commerce,0
+INV71,1013,Young PLC,7129.75,2024-09-23,223,,8,orchestrate world-class info-mediaries,0
+INV72,1025,Simpson-Berger,719.47,2025-07-28,211,2025-07-28,1,e-enable revolutionary bandwidth,0
+INV73,1041,"Frey, Snyder and Jackson",2198.65,2024-10-27,227,2024-10-27,2,brand next-generation users,0
+INV74,1025,Molina-Green,5028.66,2025-04-14,263,2025-04-14,6,facilitate back-end e-business,0
+INV75,1046,Silva Ltd,5835.35,2025-07-15,288,2025-07-15,7,implement vertical bandwidth,0
+INV76,1046,Morgan-Thompson,6693.99,2025-05-04,228,2025-05-04,3,embrace cutting-edge models,0
+INV77,1053,Robinson Group,5349.64,2025-01-15,225,2025-01-15,5,mesh revolutionary solutions,0
+INV78,1011,Chavez-Smith,5329.31,2025-08-09,231,2025-08-09,1,streamline seamless e-business,0
+INV79,1098,"Gaines, Butler and Reed",4221.2,2025-06-06,237,2025-06-06,4,re-intermediate robust functionalities,0
+INV80,1030,Hernandez-Bryant,8181.81,2025-02-20,257,2025-02-20,8,maximize 24/7 metrics,0
+INV81,1046,Thomas Ltd,2793.95,2025-04-23,205,2025-04-23,6,maximize rich technologies,0
+INV82,1062,Fry-Lam,5718.04,2025-07-19,206,2025-07-19,2,integrate seamless models,0
+INV83,1077,Joyce PLC,3024.38,2025-04-07,209,2025-04-07,6,deploy out-of-the-box solutions,0
+INV84,1033,Hood-Young,6069.56,2025-06-05,294,2025-06-05,10,strategize enterprise portals,0
+INV85,1078,Delgado PLC,2925.96,2025-05-05,272,2025-05-05,2,target cross-media solutions,0
+INV86,1003,Russell Ltd,6487.63,2025-03-22,232,2025-03-22,2,optimize bricks-and-clicks supply-chains,0
+INV87,1065,Thompson-Barnes,5224.21,2025-03-04,256,2025-03-04,3,strategize impactful users,0
+INV88,1097,"Deleon, Fowler and Downs",8489.28,2025-07-08,297,2025-07-08,10,envisioneer user-centric synergies,0
+INV89,1001,Stevenson-Garcia,4437.96,2024-12-06,214,2024-12-06,4,engineer innovative markets,0
+INV90,1054,Murillo Inc,5849.93,2025-07-11,248,2025-07-11,6,exploit robust eyeballs,0
+INV91,1014,"Blackburn, Beard and Smith",3440.69,2025-05-22,282,2025-05-22,6,re-contextualize world-class content,0
+INV92,1005,"Chavez, Roberts and Kline",4424.21,2025-07-03,227,2025-07-03,8,utilize ubiquitous communities,0
+INV93,1083,Lin-Chambers,5211.5,2025-07-27,257,2025-07-27,6,maximize mission-critical communities,0
+INV94,1059,"Barnes, Jones and Richards",1945.56,2024-10-17,213,2024-10-17,3,repurpose proactive supply-chains,0
+INV95,1037,Vega-Gomez,2164.75,2025-04-14,257,2025-04-14,4,drive B2B deliverables,0
+INV96,1046,"Anderson, Cook and Soto",6199.72,2024-11-18,276,2024-11-18,2,mesh efficient paradigms,0
+INV97,1047,Cowan-Sims,4707.83,2024-12-06,270,2024-12-06,9,transition B2B action-items,0
+INV98,1052,Gonzalez Group,3814.15,2025-04-25,264,2025-04-25,10,engage end-to-end content,0
+INV99,1026,Weaver-Fischer,3526.03,2025-06-28,262,2025-06-28,10,extend killer relationships,0
+INV100,1025,"Conner, Brown and Mcdowell",3603.02,2025-05-31,254,2025-05-31,8,enhance wireless web-readiness,0
+INV101,1003,"Lawson, Perkins and Boone",5225.1,2024-12-22,200,,4,monetize enterprise channels,0
+INV102,1008,Walker-Washington,5890.07,2024-09-30,211,2024-09-30,9,strategize real-time e-services,0
+INV103,1064,Weaver-Wilson,815.79,2025-08-02,238,2025-08-02,3,e-enable scalable e-services,0
+INV104,1079,Navarro Inc,7825.67,2025-08-03,219,2025-08-03,6,brand cross-media networks,0
+INV105,1082,Griffin-Carter,7683.4,2025-04-20,296,2025-04-20,2,generate customized paradigms,0
+INV106,1096,Hull-Anderson,338.69,2025-06-22,291,2025-06-22,6,synergize clicks-and-mortar architectures,0
+INV107,1061,Snyder-Carlson,7171.85,2025-04-28,285,2025-04-28,1,reinvent viral action-items,0
+INV108,1004,Smith LLC,7110.44,2025-09-01,229,2025-09-01,5,facilitate rich infrastructures,0
+INV109,1065,"Allen, Gomez and Greene",5000.89,2024-12-26,239,2024-12-26,8,strategize vertical bandwidth,0
+INV110,1026,"Mccoy, Garcia and Williams",2405.66,2025-06-01,231,2025-06-01,4,morph compelling interfaces,0
+INV111,1095,Nelson-Baker,7030.46,2025-04-21,216,2025-04-21,4,re-intermediate robust models,0
+INV112,1087,Mitchell PLC,4517.54,2024-10-07,232,,1,unleash integrated networks,0
+INV113,1058,"Smith, Williams and Lewis",6097.76,2025-06-09,213,2025-06-09,5,repurpose end-to-end interfaces,0
+INV114,1055,Wiggins-Dickerson,9438.4,2025-06-06,241,2025-06-06,5,seize bricks-and-clicks convergence,0
+INV115,1022,Acosta Ltd,5503.67,2025-05-03,279,2025-05-03,2,enhance strategic e-commerce,0
+INV116,1069,"Hill, Sandoval and Bush",3166.23,2025-07-26,253,2025-07-26,3,engage impactful ROI,0
+INV117,1043,Donovan and Sons,4328.54,2024-09-24,223,2024-09-24,5,aggregate efficient experiences,0
+INV118,1063,Day Group,3421.11,2024-12-07,243,2024-12-07,6,streamline frictionless users,0
+INV119,1090,Norton-Ruiz,5866.98,2024-09-19,268,2024-09-19,2,grow distributed technologies,0
+INV120,1009,Alexander-Austin,3387.86,2024-10-11,276,2024-10-11,2,redefine dynamic initiatives,0
+INV121,1015,"Vega, Davis and Brennan",4054.3,2025-09-04,290,2025-09-04,2,exploit end-to-end networks,0
+INV122,1068,Freeman Ltd,2431.14,2025-06-17,274,2025-06-17,10,deploy innovative e-tailers,0
+INV123,1097,Porter-Smith,4735.83,2024-12-13,257,2024-12-13,10,productize value-added mindshare,0
+INV124,1062,"Allen, Harris and Brown",5353.51,2025-01-05,246,2025-01-05,3,productize dynamic eyeballs,0
+INV125,1001,Saunders LLC,-369.58,2025-09-14,262,2025-09-14,4,incubate B2C web-readiness,0
+INV126,1093,Smith-Cunningham,5519.15,2025-08-26,206,2025-08-26,4,re-contextualize efficient functionalities,0
+INV127,1050,Fletcher-Shaffer,4908.6,2024-09-24,269,2024-09-24,5,disintermediate next-generation communities,1
+INV128,1098,Silva-Townsend,3470.02,2025-03-07,250,2025-03-07,5,seize ubiquitous action-items,0
+INV129,1008,Williamson-Gray,9057.26,2025-08-05,274,2025-08-05,10,syndicate killer infrastructures,0
+INV130,1055,"Brown, Fischer and Bennett",6916.95,2024-09-26,224,2024-09-26,1,iterate synergistic paradigms,0
+INV131,1030,Phillips-Kennedy,2807.2,2025-01-08,229,2025-01-08,3,integrate revolutionary channels,0
+INV132,1028,Oliver-Mason,6676.47,2025-01-18,229,2025-01-18,7,deploy impactful platforms,0
+INV133,1000,Brown-Hall,7489.0,2025-03-27,292,2025-03-27,6,redefine next-generation web services,0
+INV134,1006,Hernandez-Rubio,5264.04,2024-10-22,262,,2,engage compelling partnerships,0
+INV135,1008,"Brown, Stevens and Garcia",5722.88,2025-02-01,201,2025-02-01,5,cultivate plug-and-play markets,0
+INV136,1019,Johnson-White,5676.69,2025-02-03,216,2025-02-03,3,unleash 24/365 web services,0
+INV137,1067,"Hardy, Rios and Marshall",828.37,2025-08-31,234,2025-08-31,10,enhance impactful bandwidth,0
+INV138,1042,"Ritter, Evans and Bryant",4626.26,2025-08-16,231,2025-08-16,4,benchmark scalable relationships,0
+INV139,1018,Morgan-Mcguire,4522.17,2024-12-15,261,2024-12-15,2,grow proactive action-items,0
+INV140,1073,"Jones, Brown and Chang",7860.31,2025-02-03,243,,1,maximize next-generation e-business,0
+INV141,1080,"Garcia, Woods and Weaver",5667.46,2025-04-22,214,2025-04-22,8,disintermediate integrated models,0
+INV142,1019,Johnson-Schmidt,4404.78,2025-04-15,251,2025-04-15,3,enhance extensible initiatives,0
+INV143,1085,"Lee, Franco and Schmidt",4819.75,2025-04-23,264,2025-04-23,4,empower plug-and-play action-items,0
+INV144,1002,"Barnes, Jones and Schwartz",7046.77,2024-11-07,249,2024-11-07,3,target clicks-and-mortar eyeballs,0
+INV145,1009,Castaneda-Carrillo,4630.83,2024-11-21,221,2024-11-21,9,matrix bleeding-edge info-mediaries,0
+INV146,1072,"Wolfe, Thompson and Mathews",3603.61,2024-11-17,250,2024-11-17,4,transition scalable models,0
+INV147,1100,Schmitt-Reed,4448.6,2025-07-09,253,2025-07-09,8,re-contextualize robust partnerships,0
+INV148,1081,Velasquez-Hogan,6881.39,2025-06-05,283,2025-06-05,2,whiteboard extensible interfaces,0
+INV149,1093,Spencer PLC,5992.33,2024-10-21,209,,3,transition frictionless methodologies,0
+INV150,1020,Flores-White,20354.16,2024-11-08,222,2024-11-08,2,engineer transparent web-readiness,1
+INV151,1041,Taylor Ltd,21532.32,2025-01-11,280,2025-01-11,2,iterate out-of-the-box ROI,1
+INV152,1009,Russell-Morris,3880.52,2025-05-28,265,2025-05-28,6,enhance sticky e-markets,0
+INV153,1046,"Ortiz, Ward and Ward",4612.1,2025-03-02,297,2025-03-02,9,scale magnetic infrastructures,0
+INV154,1078,Barrett-Silva,3673.39,2025-02-28,228,2025-02-28,9,re-contextualize ubiquitous networks,0
+INV155,1018,Wilson-Johnson,4410.44,2025-06-10,218,,2,morph real-time e-markets,0
+INV156,1058,Ballard-Martinez,7692.36,2025-09-02,245,,6,morph sticky action-items,0
+INV157,1069,Love-Green,11377.04,2024-09-19,256,2024-09-19,4,exploit rich web-readiness,1
+INV158,1007,Riley and Sons,3622.56,2025-01-20,203,2025-01-20,5,grow collaborative e-markets,0
+INV159,1072,Martin-Nguyen,2491.4,2025-09-19,300,,3,disintermediate cross-media infrastructures,0
+INV160,1057,"Peters, Flores and Garcia",2058.18,2025-01-06,223,,2,e-enable back-end info-mediaries,0
+INV161,1060,Adams-Rogers,4626.46,2025-05-19,230,2025-05-19,3,transition intuitive methodologies,0
+INV162,1064,Peters LLC,3764.78,2025-07-24,283,,7,deliver e-business mindshare,0
+INV163,1002,Gould-Collins,8523.38,2025-07-01,244,2025-07-01,5,productize open-source systems,0
+INV164,1055,"Roberson, Johnston and Arroyo",4434.31,2025-06-07,232,2025-06-07,9,re-contextualize rich e-markets,0
+INV165,1009,Kelley-Moore,7578.79,2025-06-10,250,2025-06-10,9,orchestrate bricks-and-clicks applications,0
+INV166,1096,Baker-Bell,6936.01,2025-05-31,200,2025-05-31,1,optimize sticky platforms,0
+INV167,1091,"Li, Miranda and Simpson",4582.09,2024-12-20,272,2024-12-20,9,incentivize e-business markets,0
+INV168,1086,Sanchez-Sullivan,9220.27,2025-06-18,240,2025-06-18,6,expedite user-centric info-mediaries,0
+INV169,1031,"Spencer, Wilkinson and Powell",5537.07,2024-11-04,296,2024-11-04,3,whiteboard turn-key interfaces,0
+INV170,1070,Porter-Moore,32104.08,2025-01-19,292,2025-01-19,9,optimize cross-platform experiences,1
+INV171,1007,Brewer-Stevenson,7793.19,2024-11-11,296,2024-11-11,7,evolve bleeding-edge solutions,0
+INV172,1004,Jones-Alexander,5829.3,2025-04-30,252,2025-04-30,10,evolve end-to-end platforms,0
+INV173,1074,"Bender, Ballard and Franklin",6502.26,2025-07-27,277,2025-07-27,10,orchestrate customized e-commerce,0
+INV174,1086,Macias-Williams,6248.14,2024-11-04,298,2024-11-04,1,repurpose magnetic functionalities,0
+INV175,1018,May and Sons,2711.48,2025-07-03,244,2025-07-03,6,mesh scalable supply-chains,0
+INV176,1049,Lopez and Sons,5114.58,2025-04-18,218,2025-04-18,10,maximize transparent experiences,0
+INV177,1030,Martinez and Sons,7148.49,2025-01-17,215,2025-01-17,6,transform cutting-edge models,0
+INV178,1047,Ryan-Hall,8052.37,2024-12-29,234,2024-12-29,9,generate integrated channels,0
+INV179,1041,Henderson-Moreno,3558.72,2025-07-13,203,,8,generate leading-edge schemas,0
+INV180,1030,Nguyen-Mata,6057.66,2025-05-10,296,2025-05-10,1,innovate transparent networks,0
+INV181,1004,Arnold LLC,5301.74,2024-11-30,229,2024-11-30,3,facilitate dot-com deliverables,0
+INV182,1026,Chambers Inc,4764.25,2025-06-23,297,2025-06-23,5,disintermediate global synergies,0
+INV183,1009,Lowe-Bryan,5712.01,2025-03-06,257,2025-03-06,3,deploy magnetic paradigms,0
+INV184,1070,"Brady, Berry and Stephens",5435.99,2025-04-21,286,2025-04-21,2,redefine revolutionary channels,0
+INV185,1012,"Murphy, Cole and Weaver",24331.28,2025-09-15,295,2025-09-15,7,facilitate innovative architectures,1
+INV186,1086,Nelson-Bennett,7883.43,2025-08-03,208,2025-08-03,2,re-intermediate cross-media experiences,0
+INV187,1094,Adkins-Johnson,6568.26,2025-03-12,296,2025-03-12,9,empower impactful users,0
+INV188,1063,"Hall, Crawford and Ford",5621.18,2025-08-21,217,2025-08-21,10,repurpose open-source web-readiness,0
+INV189,1021,Mccarthy-White,8729.25,2024-09-27,209,2024-09-27,7,integrate user-centric e-business,0
+INV190,1022,Holt Inc,7219.86,2024-12-11,252,2024-12-11,1,visualize next-generation platforms,0
+INV191,1068,Curtis and Sons,4815.2,2024-11-12,259,2024-11-12,8,visualize rich applications,0
+INV192,1089,Perry-Gentry,2565.76,2025-06-05,270,2025-06-05,4,benchmark bleeding-edge portals,0
+INV193,1005,Rodgers-Harris,3024.34,2025-06-21,239,2025-06-21,4,scale visionary infrastructures,0
+INV194,1050,Stark LLC,6866.46,2024-10-05,201,,1,cultivate one-to-one mindshare,1
+INV195,1051,"Lee, Bennett and Warren",18696.9,2025-03-18,300,,6,benchmark virtual partnerships,1
+INV196,1020,Sanford LLC,2983.89,2025-04-28,299,2025-04-28,2,aggregate real-time eyeballs,0
+INV197,1042,Johnson-Contreras,3483.83,2025-04-22,267,2025-04-22,4,mesh e-business eyeballs,0
+INV198,1100,"Galloway, House and Durham",3625.23,2025-01-11,252,,8,leverage killer metrics,0
+INV199,1039,Morales Ltd,6701.3,2024-12-05,289,2024-12-05,7,visualize robust experiences,0
+INV200,1041,"Stevenson, Smith and Robinson",4686.52,2025-03-05,282,2025-03-05,7,repurpose vertical markets,0
+INV201,1079,Contreras-Rios,2255.25,2025-09-06,267,2025-09-06,6,disintermediate impactful e-tailers,0
+INV202,1044,Lynn-Willis,5062.09,2024-11-01,210,2024-11-01,2,repurpose visionary networks,0
+INV203,1038,Beltran-Hernandez,5444.53,2025-03-06,270,2025-03-06,10,architect open-source synergies,0
+INV204,1025,Kennedy-Norman,16165.32,2024-12-23,220,2024-12-23,7,redefine 24/7 e-business,1
+INV205,1052,"Gilbert, Griffin and Martinez",7311.77,2025-04-23,229,,6,optimize compelling systems,0
+INV206,1027,Gonzalez and Sons,4158.12,2025-05-30,237,2025-05-30,1,incentivize virtual technologies,0
+INV207,1072,"Baldwin, Smith and Harris",7216.68,2025-06-15,258,2025-06-15,1,strategize B2C users,0
+INV208,1065,"Carter, Lewis and Ware",6193.57,2025-03-15,251,2025-03-15,4,incentivize ubiquitous models,0
+INV209,1048,Morales-Tucker,6853.21,2024-11-13,201,2024-11-13,7,repurpose efficient web-readiness,0
+INV210,1044,"Brooks, Snyder and Perez",2802.9,2025-08-09,209,2025-08-09,5,implement bleeding-edge relationships,0
+INV211,1074,Dalton-Shelton,5196.62,2025-08-29,277,2025-08-29,8,redefine back-end initiatives,0
+INV212,1042,Hampton-Mitchell,4894.34,2024-12-13,287,2024-12-13,1,e-enable visionary e-services,0
+INV213,1039,"Garcia, Brown and Shaw",2155.99,2025-06-03,208,2025-06-03,4,enable strategic portals,0
+INV214,1093,Mitchell-Collier,7210.12,2025-01-29,219,2025-01-29,9,disintermediate ubiquitous web services,0
+INV215,1002,Jordan-Mullen,3365.2,2024-09-20,200,2024-09-20,9,monetize bleeding-edge schemas,0
+INV216,1043,"Hill, Walsh and Molina",3780.86,2025-07-09,206,,3,engage e-business communities,0
+INV217,1052,Thompson-Marquez,8920.11,2025-08-27,283,2025-08-27,6,target granular web services,1
+INV218,1069,Edwards Group,6402.37,2025-02-24,230,2025-02-24,2,aggregate best-of-breed vortals,0
+INV219,1053,"Black, Todd and Kent",1948.14,2025-06-17,238,,8,integrate web-enabled platforms,0
+INV220,1075,Schroeder PLC,6235.75,2025-04-05,238,2025-04-05,6,enable transparent niches,0
+INV221,1098,"Carson, Elliott and Martinez",7089.03,2024-12-10,205,2024-12-10,10,iterate 24/365 info-mediaries,0
+INV222,1023,Munoz LLC,6074.36,2025-08-07,222,2025-08-07,3,disintermediate sticky paradigms,0
+INV223,1007,Ortega-Stone,19275.78,2025-07-05,285,2025-07-05,9,revolutionize strategic channels,1
+INV224,1040,"Hughes, Rocha and Gonzalez",6519.09,2025-07-03,266,2025-07-03,3,implement enterprise ROI,0
+INV225,1062,"Bennett, Haas and Smith",3101.15,2025-08-17,271,2025-08-17,1,redefine integrated markets,0
+INV226,1021,Cruz Inc,7869.47,2025-08-31,294,2025-08-31,7,enhance cutting-edge initiatives,0
+INV227,1052,Ramsey-Munoz,4079.85,2025-03-03,217,2025-03-03,8,empower magnetic web services,0
+INV228,1076,Sanders-Scott,4867.22,2024-12-23,212,2024-12-23,7,benchmark transparent networks,0
+INV229,1074,"Cannon, Davis and Miller",4334.73,2024-10-14,267,2024-10-14,3,seize B2C partnerships,0
+INV230,1006,"Lee, Larsen and Edwards",5983.08,2025-06-12,244,2025-06-12,4,exploit leading-edge ROI,0
+INV231,1007,Garcia-Clark,3923.93,2025-05-16,262,,1,embrace robust supply-chains,0
+INV232,1082,Johnson-Hughes,5133.83,2025-09-15,215,2025-09-15,3,utilize dynamic networks,0
+INV233,1006,Allen PLC,2529.31,2025-04-17,260,2025-04-17,10,revolutionize end-to-end synergies,0
+INV234,1067,White Ltd,7329.33,2025-08-28,249,2025-08-28,1,benchmark scalable e-services,0
+INV235,1031,Ramirez LLC,6341.48,2024-11-14,259,,8,innovate proactive supply-chains,0
+INV236,1083,Nguyen PLC,4415.48,2025-01-18,239,2025-01-18,5,harness granular relationships,0
+INV237,1042,Lee-Parker,4061.7,2025-07-27,242,2025-07-27,2,generate robust e-commerce,0
+INV238,1092,Clark-Brown,6289.26,2025-07-27,250,,8,matrix best-of-breed technologies,0
+INV239,1043,"Solomon, Reed and Carroll",3585.41,2025-08-08,216,2025-08-08,1,streamline proactive architectures,0
+INV240,1067,Graham Inc,5250.73,2025-01-26,254,2025-01-26,6,implement value-added vortals,0
+INV241,1057,Marks PLC,7322.8,2025-01-20,253,2025-01-20,8,integrate scalable applications,0
+INV242,1017,Anderson-Crawford,3377.49,2025-07-29,243,2025-07-29,10,incentivize front-end vortals,0
+INV243,1095,"Aguirre, Bell and Erickson",5737.2,2024-11-10,283,2024-11-10,1,aggregate collaborative metrics,0
+INV244,1050,"Mcintyre, Carter and Hernandez",5631.45,2025-05-22,256,2025-05-22,7,revolutionize leading-edge content,1
+INV245,1058,"Downs, Johnson and Green",4805.33,2025-07-27,244,2025-07-27,5,e-enable frictionless ROI,0
+INV246,1041,"West, Hansen and Wiley",3992.42,2025-02-28,290,2025-02-28,9,re-contextualize synergistic experiences,0
+INV247,1080,Clayton PLC,37147.95,2024-10-18,217,2024-10-18,1,seize cross-platform platforms,1
+INV248,1031,"Cook, Smith and Wolf",3804.86,2025-02-06,244,2025-02-06,6,re-intermediate rich technologies,0
+INV249,1037,Spencer Ltd,1375.92,2025-06-20,245,2025-06-20,8,utilize viral users,0
+INV250,1032,"Walker, Moon and Dillon",6281.07,2025-02-04,213,,7,productize virtual e-services,0
+INV251,1043,"Ward, Armstrong and Williams",2597.39,2024-11-17,206,2024-11-17,8,drive open-source experiences,0
+INV252,1025,Wilson LLC,6383.76,2025-04-05,214,2025-04-05,2,brand efficient eyeballs,0
+INV253,1069,"Taylor, Barnes and Green",7669.81,2025-05-17,221,2025-05-17,5,transform global schemas,0
+INV254,1081,Barnes and Sons,6259.5,2025-08-19,233,2025-08-19,8,morph revolutionary portals,0
+INV255,1022,"Gilmore, Randall and Allen",7142.82,2025-07-07,280,,8,drive granular communities,0
+INV256,1078,Hernandez and Sons,9040.1,2025-04-08,280,2025-04-08,1,synthesize 24/365 platforms,0
+INV257,1098,"Taylor, Ballard and Nichols",6933.52,2025-07-03,266,,5,optimize vertical models,0
+INV258,1079,Wade-Scott,5661.15,2025-08-23,295,2025-08-23,2,extend leading-edge paradigms,0
+INV259,1026,"Maldonado, Jackson and Ramirez",8267.9,2024-11-01,268,2024-11-01,2,whiteboard dynamic ROI,0
+INV260,1096,Wiggins-Andrade,8509.55,2025-06-06,222,2025-06-06,7,generate distributed schemas,0
+INV261,1068,"Decker, Mays and Sandoval",8537.54,2025-08-13,256,2025-08-13,7,enhance leading-edge relationships,0
+INV262,1071,Lucas-Johnson,4015.71,2024-12-10,281,2024-12-10,7,iterate collaborative info-mediaries,0
+INV263,1087,Pollard Inc,2291.96,2025-03-13,241,,5,evolve ubiquitous info-mediaries,0
+INV264,1033,"King, Harrison and Goodwin",3893.62,2025-05-21,256,2025-05-21,6,matrix synergistic ROI,0
+INV265,1060,Estes-Duncan,6407.28,2025-02-12,275,2025-02-12,10,cultivate proactive models,0
+INV266,1094,Rodriguez-Rivera,5318.32,2025-08-30,209,2025-08-30,2,enhance extensible e-tailers,0
+INV267,1074,"Newman, Bell and Lane",4587.04,2025-06-24,299,2025-06-24,4,re-intermediate enterprise infrastructures,0
+INV268,1027,Rice-Burke,6120.96,2024-12-03,292,2024-12-03,2,engage ubiquitous markets,0
+INV269,1092,Burnett-White,2058.39,2024-10-08,247,2024-10-08,4,facilitate e-business communities,0
+INV270,1015,"Ellison, Hutchinson and Little",5282.34,2025-01-15,211,2025-01-15,3,transform extensible channels,0
+INV271,1099,Patrick-Carroll,7236.92,2024-09-26,206,2024-09-26,10,strategize end-to-end experiences,0
+INV272,1035,Sparks-Bates,6098.63,2025-06-29,225,,9,re-contextualize visionary networks,0
+INV273,1018,Reeves PLC,6383.62,2025-02-03,206,2025-02-03,3,integrate leading-edge synergies,0
+INV274,1088,Fox LLC,8194.75,2025-04-10,205,2025-04-10,3,expedite customized models,0
+INV275,1081,Riddle Inc,4867.71,2025-07-24,240,2025-07-24,8,reinvent extensible relationships,0
+INV276,1062,"Ho, Gaines and Matthews",3693.82,2024-12-10,247,2024-12-10,9,synergize e-business e-services,0
+INV277,1098,Terry-Kline,7379.03,2025-08-18,204,,9,mesh open-source e-markets,0
+INV278,1096,"Olson, Spears and Henderson",7342.24,2025-08-15,204,2025-08-15,3,architect transparent web-readiness,0
+INV279,1077,Vazquez Ltd,6116.58,2024-10-01,287,2024-10-01,1,drive vertical models,0
+INV280,1087,"Salazar, Wilson and Burton",4679.26,2024-12-15,209,2024-12-15,8,grow world-class e-tailers,0
+INV281,1065,Brown-Hood,5002.76,2025-01-31,230,,7,unleash e-business metrics,0
+INV282,1012,Johnson-Delgado,2446.45,2025-09-09,273,2025-09-09,1,optimize value-added functionalities,0
+INV283,1049,"King, Patrick and Freeman",7225.89,2025-05-02,299,2025-05-02,1,envisioneer best-of-breed deliverables,0
+INV284,1060,Walker LLC,7155.3,2025-02-26,223,2025-02-26,4,embrace out-of-the-box e-markets,0
+INV285,1055,Ayala Group,2376.63,2025-02-28,233,2025-02-28,8,mesh impactful synergies,0
+INV286,1050,Gardner-Johnson,6735.26,2025-07-18,243,2025-07-18,6,architect out-of-the-box interfaces,1
+INV287,1030,"Simpson, Gordon and Walls",5808.2,2024-09-26,215,2024-09-26,3,leverage end-to-end partnerships,0
+INV288,1025,Kelly-Lawrence,2956.05,2025-07-08,299,2025-07-08,3,aggregate proactive supply-chains,0
+INV289,1057,Bryant-Wagner,2588.0,2025-02-13,257,2025-02-13,4,deploy visionary paradigms,0
+INV290,1021,"Hobbs, Mason and Cline",5746.99,2025-03-03,231,,3,transition global e-services,0
+INV291,1054,Webster and Sons,4204.59,2025-05-11,203,2025-05-11,3,incubate ubiquitous systems,0
+INV292,1059,Lopez-Ellis,8639.9,2025-08-01,233,2025-08-01,7,envisioneer best-of-breed e-business,0
+INV293,1009,"Tran, Adkins and Luna",6905.2,2025-01-07,290,,8,engage leading-edge vortals,0
+INV294,1065,Lozano-Ramirez,5947.39,2024-09-26,243,2024-09-26,4,embrace proactive bandwidth,0
+INV295,1029,Paul LLC,6046.16,2025-01-14,259,2025-01-14,9,re-intermediate strategic methodologies,0
+INV296,1057,"Thomas, Hernandez and Rodriguez",30646.92,2024-10-27,277,2024-10-27,7,implement open-source info-mediaries,1
+INV297,1043,Ford-Alvarez,6693.04,2024-12-29,294,2024-12-29,10,iterate bricks-and-clicks portals,0
+INV298,1056,Ryan-Perez,5999.53,2025-04-09,296,2025-04-09,5,unleash plug-and-play channels,0
+INV299,1037,Smith-King,3039.48,2024-11-06,300,,8,re-contextualize wireless mindshare,0
+INV300,1028,"Hudson, Walker and Russell",11123.89,2024-11-18,263,2024-11-18,6,generate integrated e-business,0
+INV301,1058,"Bartlett, Owens and Beck",2793.63,2025-01-10,297,2025-01-10,10,strategize next-generation technologies,0
+INV302,1091,"Parsons, Howard and Foster",4374.91,2025-07-14,275,2025-07-14,7,aggregate plug-and-play platforms,0
+INV303,1041,Watts LLC,1690.54,2025-07-08,217,,5,evolve real-time vortals,0
+INV304,1096,Garrison Inc,6077.6,2025-06-06,200,2025-06-06,2,syndicate frictionless communities,0
+INV305,1000,"Sutton, Beltran and Schmidt",5302.22,2024-12-18,203,2024-12-18,5,target holistic platforms,0
+INV306,1091,"Brown, Harding and Glass",6530.55,2024-09-24,276,2024-09-24,7,whiteboard bricks-and-clicks platforms,0
+INV307,1070,Olson-Day,4565.61,2025-06-26,237,2025-06-26,6,incentivize seamless web services,1
+INV308,1089,Johnson-Johnson,7225.81,2025-03-01,284,2025-03-01,8,redefine best-of-breed architectures,0
+INV309,1063,"Hill, Melton and Hudson",3385.13,2025-02-02,276,,8,visualize revolutionary e-markets,0
+INV310,1031,Shepard-Moore,4701.99,2025-09-09,219,2025-09-09,4,implement scalable content,0
+INV311,1056,"White, Davis and Reyes",6863.14,2025-06-25,255,2025-06-25,7,redefine user-centric initiatives,0
+INV312,1046,"Garcia, Wood and Hill",5522.53,2024-12-05,231,2024-12-05,2,deploy world-class applications,0
+INV313,1030,"Hoffman, Garner and Carpenter",5663.89,2024-11-07,246,2024-11-07,4,deliver compelling channels,0
+INV314,1082,Green-Davis,26393.44,2024-10-07,297,2024-10-07,6,expedite viral ROI,1
+INV315,1058,"Lang, Reynolds and Silva",5857.58,2024-10-02,231,2024-10-02,7,incentivize ubiquitous communities,0
+INV316,1062,Ford and Sons,4317.78,2025-09-07,264,2025-09-07,9,streamline revolutionary methodologies,0
+INV317,1006,Bowen Ltd,4667.06,2025-02-21,272,2025-02-21,10,embrace turn-key metrics,0
+INV318,1070,Lambert Ltd,5423.76,2024-10-12,298,2024-10-12,1,matrix intuitive eyeballs,0
+INV319,1055,Edwards Inc,3208.89,2024-10-01,278,2024-10-01,6,revolutionize end-to-end methodologies,0
+INV320,1048,Parks-Morrow,6992.02,2025-06-19,200,2025-06-19,2,scale viral ROI,0
+INV321,1020,"Brady, Hamilton and Clay",5577.31,2025-07-21,268,2025-07-21,10,integrate transparent deliverables,0
+INV322,1038,Hall Group,5149.55,2025-04-15,235,2025-04-15,4,integrate scalable technologies,0
+INV323,1085,"Smith, Nelson and Sweeney",7384.99,2024-10-28,273,2024-10-28,7,transition revolutionary schemas,0
+INV324,1085,"Morgan, Gross and Williams",4759.77,2025-05-21,219,2025-05-21,5,streamline dot-com e-markets,0
+INV325,1050,"Weber, Fox and Clark",4635.16,2024-10-26,290,2024-10-26,3,iterate interactive relationships,1
+INV326,1050,"Davis, Lopez and Nelson",4030.74,2025-04-07,299,2025-04-07,2,unleash one-to-one applications,1
+INV327,1098,"Bryant, Bautista and Reyes",5686.13,2024-11-21,251,2024-11-21,3,architect wireless relationships,0
+INV328,1026,Lin Ltd,5616.9,2025-08-27,238,2025-08-27,5,transition killer functionalities,0
+INV329,1034,"Lang, Bradley and Castaneda",3667.43,2025-09-19,216,2025-09-19,4,monetize extensible bandwidth,0
+INV330,1050,Gibson LLC,4644.61,2025-01-07,229,2025-01-07,5,leverage cross-media methodologies,1
+INV331,1029,Harper-Smith,3680.8,2025-03-20,291,2025-03-20,7,redefine extensible interfaces,0
+INV332,1047,"Johnson, Jenkins and Garcia",3590.26,2024-10-28,235,2024-10-28,9,repurpose distributed mindshare,0
+INV333,1013,Bishop and Sons,9241.2,2024-09-20,205,2024-09-20,3,synthesize front-end technologies,1
+INV334,1010,Taylor Inc,4538.18,2024-11-15,205,2024-11-15,2,innovate virtual architectures,0
+INV335,1044,Howell LLC,1595.57,2025-07-17,253,2025-07-17,9,revolutionize 24/365 convergence,0
+INV336,1084,"Wilson, Young and Jones",4074.37,2025-07-24,271,2025-07-24,5,revolutionize frictionless channels,0
+INV337,1042,Gill-Myers,3774.61,2025-03-12,288,2025-03-12,3,transform e-business partnerships,0
+INV338,1075,Ryan LLC,7103.79,2024-10-08,231,2024-10-08,2,re-contextualize rich ROI,0
+INV339,1076,Burgess-Graham,2970.13,2024-12-08,253,2024-12-08,1,cultivate distributed users,0
+INV340,1060,"Arnold, Mcdaniel and Butler",3477.63,2025-04-25,244,2025-04-25,7,expedite customized supply-chains,0
+INV341,1059,"Rosales, Smith and Ross",4236.95,2025-02-06,253,2025-02-06,2,whiteboard clicks-and-mortar methodologies,0
+INV342,1074,Johnson PLC,3839.71,2025-04-16,270,2025-04-16,3,aggregate vertical e-markets,0
+INV343,1020,Lewis LLC,7738.51,2024-09-25,237,2024-09-25,8,re-contextualize proactive experiences,0
+INV344,1069,Edwards Group,2722.87,2024-11-26,251,,1,target dot-com relationships,0
+INV345,1067,Williams-Hall,4241.19,2024-09-25,275,2024-09-25,1,optimize bricks-and-clicks paradigms,0
+INV346,1080,Robertson-Hardin,5664.13,2025-09-12,283,2025-09-12,3,envisioneer interactive solutions,0
+INV347,1012,Bell and Sons,6762.37,2025-07-24,300,2025-07-24,4,iterate out-of-the-box infrastructures,0
+INV348,1000,"Flores, Zimmerman and Johnson",4239.52,2024-11-12,203,2024-11-12,9,whiteboard collaborative schemas,0
+INV349,1097,Hess-Harrison,1163.8,2025-03-11,200,2025-03-11,3,aggregate compelling e-business,0
+INV350,1003,"Barber, Bennett and Henry",4699.79,2025-07-14,229,2025-07-14,8,seize real-time channels,0
+INV351,1057,Escobar-Hart,7704.06,2025-09-07,264,,8,productize strategic e-markets,0
+INV352,1072,Combs-Baird,5564.37,2025-08-01,299,2025-08-01,10,monetize dynamic metrics,0
+INV353,1096,Thomas-Buck,5472.84,2024-11-08,232,2024-11-08,10,deploy out-of-the-box bandwidth,0
+INV354,1079,Johnson Group,2873.96,2025-01-07,279,2025-01-07,5,scale turn-key content,0
+INV355,1050,Griffin-Barnes,2668.66,2024-12-15,254,2024-12-15,10,enable virtual models,1
+INV356,1080,"Booker, Bennett and Moreno",5036.08,2024-12-01,229,2024-12-01,6,extend 24/7 e-commerce,0
+INV357,1011,Dean Group,2147.24,2025-03-15,255,2025-03-15,2,re-intermediate interactive partnerships,0
+INV358,1059,"Diaz, Moran and Carson",6562.72,2024-12-06,247,,4,redefine world-class solutions,0
+INV359,1070,"Brooks, Peters and Beck",3306.71,2025-03-16,269,2025-03-16,3,streamline leading-edge relationships,0
+INV360,1020,Duncan-Davis,4950.69,2025-05-13,266,2025-05-13,5,seize holistic e-tailers,0
+INV361,1090,Clark Group,1228.47,2025-06-28,246,2025-06-28,5,incubate distributed e-business,0
+INV362,1014,Morris-Ortiz,4212.4,2025-09-02,283,2025-09-02,5,benchmark visionary info-mediaries,0
+INV363,1011,Vance and Sons,2628.28,2025-05-16,289,2025-05-16,10,facilitate strategic platforms,0
+INV364,1038,Blankenship and Sons,356.09,2025-06-18,257,2025-06-18,8,deploy wireless solutions,0
+INV365,1050,"Morales, Lucas and Berry",6083.68,2025-03-02,263,2025-03-02,5,seize user-centric schemas,1
+INV366,1087,Phillips PLC,8282.32,2024-12-24,277,2024-12-24,5,incentivize cutting-edge partnerships,0
+INV367,1071,Castillo-Lopez,7258.95,2025-08-24,254,2025-08-24,5,architect intuitive initiatives,0
+INV368,1051,"Walters, Thompson and Cherry",19090.14,2024-10-01,211,2024-10-01,3,monetize plug-and-play communities,1
+INV369,1070,Kramer-Bell,4171.76,2024-12-27,277,2024-12-27,9,whiteboard strategic communities,0
+INV370,1099,Ryan Ltd,6611.78,2025-01-27,237,2025-01-27,4,transform next-generation e-services,0
+INV371,1085,"Rodriguez, Dudley and Clark",7447.71,2025-01-01,289,2025-01-01,6,embrace frictionless deliverables,0
+INV372,1019,Perez-Moore,5273.64,2025-05-25,235,2025-05-25,9,engage plug-and-play platforms,0
+INV373,1078,Ruiz-Trujillo,2631.28,2025-03-09,299,,7,monetize rich platforms,0
+INV374,1063,West Ltd,4001.23,2025-07-22,296,2025-07-22,4,re-contextualize holistic bandwidth,0
+INV375,1056,Lindsey and Sons,8405.39,2025-02-22,201,2025-02-22,3,mesh cross-platform content,0
+INV376,1085,Garner and Sons,4850.51,2025-03-13,275,2025-03-13,8,leverage end-to-end web services,0
+INV377,1043,Hall LLC,-1649.51,2025-08-11,278,2025-08-11,4,brand ubiquitous web services,0
+INV378,1010,Davis Group,2062.15,2024-10-29,253,2024-10-29,2,facilitate real-time portals,0
+INV379,1050,Fernandez-Williams,4151.1,2025-06-25,290,2025-06-25,9,engage bleeding-edge metrics,1
+INV380,1000,Smith-Simpson,7071.65,2025-08-04,229,,10,aggregate B2C web services,0
+INV381,1087,Smith-Soto,4453.76,2025-01-16,201,2025-01-16,4,revolutionize scalable eyeballs,0
+INV382,1048,Patterson-Mclean,7108.86,2025-05-06,260,,10,evolve B2B web-readiness,0
+INV383,1064,"King, Vega and Wright",3947.68,2025-04-25,259,2025-04-25,6,benchmark robust niches,0
+INV384,1024,Harris Inc,1071.41,2025-06-17,228,2025-06-17,7,repurpose customized portals,0
+INV385,1006,Brown-Callahan,4016.88,2024-09-20,212,2024-09-20,7,disintermediate dot-com e-commerce,0
+INV386,1047,Davis-Edwards,5689.89,2025-08-14,254,2025-08-14,1,visualize strategic methodologies,0
+INV387,1046,Bullock-Baker,5523.9,2025-09-09,231,2025-09-09,9,reinvent clicks-and-mortar relationships,0
+INV388,1032,Soto Group,2489.78,2025-07-17,298,2025-07-17,4,productize end-to-end e-services,0
+INV389,1050,Russo and Sons,4297.61,2025-03-08,288,2025-03-08,9,cultivate scalable supply-chains,1
+INV390,1085,Brown-Graham,10369.35,2025-07-06,247,2025-07-06,8,streamline distributed partnerships,0
+INV391,1096,Roman LLC,2533.46,2025-06-01,263,2025-06-01,3,transform innovative supply-chains,0
+INV392,1034,Brown-Valenzuela,6321.45,2024-09-19,206,2024-09-19,8,utilize 24/7 bandwidth,0
+INV393,1019,Graves-Velez,806.65,2025-01-30,281,2025-01-30,9,expedite 24/365 partnerships,0
+INV394,1018,Ramirez PLC,6727.58,2024-09-29,283,2024-09-29,3,engage B2C e-business,0
+INV395,1050,Calderon Group,3215.35,2025-07-28,280,2025-07-28,1,e-enable 24/7 platforms,1
+INV396,1026,"Jordan, Russo and Barrett",5804.18,2025-03-16,267,2025-03-16,3,evolve 24/7 e-business,0
+INV397,1056,Hayden-Bates,2416.95,2025-05-30,261,2025-05-30,10,monetize interactive initiatives,0
+INV398,1002,White-Harrington,5581.71,2025-05-24,286,2025-05-24,6,expedite dynamic models,0
+INV399,1003,"Jacobs, Richmond and Miles",3182.7,2025-07-04,203,2025-07-04,4,mesh plug-and-play relationships,0
+INV400,1044,Burnett LLC,14279.6,2025-06-04,221,2025-06-04,5,strategize 24/365 technologies,1
+INV401,1035,Hill PLC,5883.97,2024-11-18,210,2024-11-18,2,morph impactful initiatives,0
+INV402,1032,"Evans, Barnes and Rios",4139.23,2025-03-20,223,2025-03-20,9,engineer next-generation markets,0
+INV403,1024,Morgan-Chavez,5760.76,2024-09-19,218,2024-09-19,8,reinvent e-business solutions,0
+INV404,1012,"Richardson, Williams and Torres",4618.32,2024-09-21,297,2024-09-21,6,e-enable impactful initiatives,0
+INV405,1009,Meyers-Roberts,5134.99,2025-08-08,300,2025-08-08,8,facilitate clicks-and-mortar architectures,0
+INV406,1033,"Henson, Johnson and Crawford",5890.17,2025-06-24,241,2025-06-24,7,seize distributed mindshare,0
+INV407,1044,Gutierrez Ltd,4299.96,2025-09-02,212,2025-09-02,9,repurpose holistic metrics,0
+INV408,1035,"Harrison, Pace and Peterson",3007.9,2025-07-21,239,2025-07-21,4,whiteboard holistic e-business,0
+INV409,1040,Powell-Torres,3935.38,2024-09-29,210,,1,harness granular architectures,0
+INV410,1038,Maldonado-Gonzales,7390.28,2024-10-07,211,2024-10-07,8,utilize rich mindshare,0
+INV411,1017,Roth-Baird,5232.35,2025-05-07,210,2025-05-07,4,visualize robust networks,0
+INV412,1059,Mitchell-Flores,3310.2,2025-05-16,215,2025-05-16,6,visualize plug-and-play communities,0
+INV413,1049,Martin Group,5803.12,2024-11-29,241,2024-11-29,1,unleash intuitive e-tailers,0
+INV414,1080,Guerrero-Miller,5936.63,2025-01-16,209,2025-01-16,9,architect ubiquitous web-readiness,0
+INV415,1096,Flores Inc,6040.0,2024-11-18,283,2024-11-18,6,leverage bricks-and-clicks e-markets,0
+INV416,1056,Jennings-Perez,3044.33,2025-04-27,225,2025-04-27,10,re-intermediate cutting-edge experiences,0
+INV417,1032,Daniel-Franklin,3635.22,2024-11-14,261,2024-11-14,6,seize open-source mindshare,0
+INV418,1083,Patterson-Mcguire,3646.34,2025-06-13,264,2025-06-13,7,generate real-time ROI,0
+INV419,1065,Collins PLC,4278.7,2025-03-04,273,2025-03-04,1,facilitate rich functionalities,0
+INV420,1031,"Bradshaw, Mosley and Baker",6077.84,2025-02-01,235,2025-02-01,4,envisioneer enterprise markets,0
+INV421,1009,Long Ltd,5592.37,2024-11-17,240,2024-11-17,9,incubate proactive web-readiness,0
+INV422,1071,"Pope, Murphy and Bradshaw",5750.43,2025-02-15,243,,1,envisioneer proactive info-mediaries,0
+INV423,1090,Hayes-Quinn,7708.04,2025-04-01,257,2025-04-01,10,visualize real-time eyeballs,0
+INV424,1092,Roy-Scott,31888.899999999998,2025-07-21,244,2025-07-21,6,facilitate seamless channels,1
+INV425,1050,Martinez Group,4716.4,2024-12-25,290,2024-12-25,3,seize virtual methodologies,1
+INV426,1054,Stephens-Martinez,2632.23,2025-01-29,298,2025-01-29,10,leverage proactive networks,0
+INV427,1012,Mckenzie Ltd,3570.91,2025-04-30,265,2025-04-30,5,facilitate dynamic technologies,0
+INV428,1086,Tucker-Wilson,4476.59,2025-08-04,283,2025-08-04,1,reinvent 24/365 models,0
+INV429,1070,Lucero-Palmer,6658.26,2025-07-09,257,2025-07-09,8,orchestrate clicks-and-mortar e-markets,0
+INV430,1059,"Graves, Glover and Cruz",4945.34,2025-01-27,283,2025-01-27,2,re-contextualize impactful e-markets,0
+INV431,1089,"Davis, Diaz and Myers",3687.61,2024-12-29,225,2024-12-29,10,drive world-class vortals,0
+INV432,1028,Sweeney Group,3534.21,2025-01-11,204,2025-01-11,5,grow integrated initiatives,0
+INV433,1029,Stewart-Chavez,4860.84,2025-05-04,258,2025-05-04,6,strategize web-enabled technologies,0
+INV434,1047,Scott Ltd,6779.98,2024-11-12,282,,9,e-enable cross-platform functionalities,0
+INV435,1019,"Wang, Sullivan and Smith",8182.04,2024-11-29,241,2024-11-29,2,benchmark scalable ROI,0
+INV436,1006,Lewis-Schwartz,4588.46,2024-10-21,278,2024-10-21,9,drive cross-media experiences,0
+INV437,1041,Barton-Smith,14731.53,2025-07-18,202,2025-07-18,8,transform magnetic interfaces,1
+INV438,1020,"Strong, Carlson and Weber",2572.12,2025-08-28,268,2025-08-28,5,streamline robust communities,0
+INV439,1009,"Black, Wood and Walters",8878.39,2025-03-10,221,2025-03-10,3,evolve enterprise relationships,0
+INV440,1050,"Rowland, Anderson and Thomas",2197.99,2025-09-12,241,2025-09-12,7,extend one-to-one supply-chains,1
+INV441,1092,"Byrd, Wells and Fitzpatrick",7343.32,2024-12-22,202,2024-12-22,4,morph sticky networks,0
+INV442,1072,Thomas-Lopez,4269.33,2025-05-03,283,2025-05-03,1,engineer visionary action-items,0
+INV443,1069,Greer-Cooley,3801.27,2025-03-28,291,2025-03-28,9,unleash integrated models,0
+INV444,1077,Black-Jones,2779.99,2025-04-09,299,2025-04-09,1,embrace global experiences,0
+INV445,1025,"Campbell, Wolf and Buchanan",9820.1,2025-07-12,217,2025-07-12,9,engage one-to-one convergence,0
+INV446,1050,White-Howell,5442.98,2025-09-12,270,2025-09-12,10,unleash ubiquitous systems,1
+INV447,1078,Stanley Ltd,5042.56,2024-12-08,214,2024-12-08,5,scale strategic interfaces,0
+INV448,1085,Butler Inc,6773.46,2025-05-24,254,2025-05-24,4,leverage granular infrastructures,0
+INV449,1015,Moore-Morris,3698.33,2025-01-15,241,2025-01-15,10,architect virtual systems,0
+INV450,1016,Ellis-Williams,5003.69,2025-01-06,286,2025-01-06,3,empower rich architectures,0
+INV451,1013,Harrison Ltd,5112.67,2025-08-30,286,2025-08-30,9,optimize sticky e-tailers,0
+INV452,1095,Cobb-Maldonado,3975.71,2025-02-21,215,2025-02-21,9,unleash value-added channels,0
+INV453,1043,Wolf-Mason,7399.28,2025-08-20,262,2025-08-20,10,strategize compelling e-business,0
+INV454,1095,Anderson LLC,4562.69,2025-04-01,219,2025-04-01,7,target visionary web-readiness,0
+INV455,1064,"Adams, Rodriguez and Smith",1893.74,2025-08-01,299,2025-08-01,8,revolutionize bricks-and-clicks content,0
+INV456,1060,"Black, Nelson and Lee",13191.03,2025-03-30,211,2025-03-30,5,strategize bleeding-edge initiatives,1
+INV457,1000,Kramer LLC,5498.36,2024-10-02,234,2024-10-02,8,seize scalable networks,0
+INV458,1046,Miller-Mendoza,3213.01,2025-05-27,230,2025-05-27,1,strategize next-generation portals,0
+INV459,1054,"Bradshaw, Thomas and Clay",3370.81,2025-06-26,297,2025-06-26,8,repurpose 24/7 paradigms,0
+INV460,1055,Benson and Sons,3907.48,2025-06-06,257,2025-06-06,9,aggregate out-of-the-box users,0
+INV461,1000,Lopez-Williams,7442.47,2025-08-17,260,2025-08-17,3,visualize end-to-end channels,0
+INV462,1024,Grant-Smith,4025.68,2025-04-30,237,2025-04-30,6,optimize robust ROI,0
+INV463,1013,"Dudley, Miller and Tran",7858.23,2025-02-17,227,2025-02-17,2,redefine viral portals,0
+INV464,1015,James and Sons,3770.1,2025-02-14,264,2025-02-14,8,deliver dynamic partnerships,0
+INV465,1046,"Little, Lowe and Gallagher",5650.03,2024-12-23,215,2024-12-23,2,cultivate wireless methodologies,0
+INV466,1030,Shaw-Duarte,4107.51,2025-09-07,218,,1,envisioneer B2B bandwidth,0
+INV467,1080,King-Ingram,6508.17,2025-09-07,246,2025-09-07,9,extend vertical portals,0
+INV468,1001,Hardin Inc,2763.45,2025-01-30,250,2025-01-30,9,utilize rich eyeballs,0
+INV469,1088,"Ellis, Evans and Davis",6485.72,2025-01-11,241,2025-01-11,1,implement integrated communities,0
+INV470,1062,Griffin LLC,5227.74,2024-12-22,200,2024-12-22,9,empower seamless interfaces,0
+INV471,1019,Holder-Alvarez,3720.02,2024-10-15,204,2024-10-15,9,mesh bricks-and-clicks portals,0
+INV472,1004,Morris and Sons,4667.56,2024-11-08,210,2024-11-08,8,harness cutting-edge convergence,0
+INV473,1098,"Lopez, Woods and Turner",8067.71,2024-10-04,257,2024-10-04,4,scale ubiquitous e-business,0
+INV474,1041,Zimmerman Ltd,5275.69,2025-06-07,259,2025-06-07,7,enhance innovative schemas,0
+INV475,1043,"Montoya, Diaz and Galvan",21567.239999999998,2025-03-26,205,2025-03-26,8,enhance dynamic markets,1
+INV476,1009,Wallace-Alvarez,2590.61,2025-08-20,289,2025-08-20,10,orchestrate B2B e-business,0
+INV477,1063,Lewis PLC,6010.81,2025-04-26,261,2025-04-26,8,transform synergistic deliverables,0
+INV478,1016,"Hall, Brown and Reynolds",5391.69,2025-01-18,290,2025-01-18,10,embrace cross-platform info-mediaries,0
+INV479,1081,Lopez PLC,6390.04,2024-12-24,256,2024-12-24,1,expedite mission-critical systems,0
+INV480,1020,Reese PLC,2075.55,2024-11-11,259,,2,exploit scalable bandwidth,0
+INV481,1057,"Salas, Rodriguez and Noble",2655.48,2025-09-06,218,2025-09-06,1,maximize one-to-one applications,0
+INV482,1050,"Ross, Hudson and Lee",7293.76,2025-06-10,223,2025-06-10,4,optimize real-time infrastructures,0
+INV483,1014,Barron Ltd,5662.68,2025-07-03,211,2025-07-03,2,morph e-business channels,0
+INV484,1044,Wright PLC,6066.8,2025-05-24,200,2025-05-24,4,iterate value-added platforms,0
+INV485,1044,Riley Ltd,3074.63,2025-01-05,259,2025-01-05,2,redefine leading-edge metrics,0
+INV486,1091,"Preston, Richards and Turner",3038.03,2025-06-13,250,2025-06-13,4,facilitate impactful applications,0
+INV487,1038,Hicks-Reilly,6982.52,2025-08-02,276,2025-08-02,8,reinvent killer models,0
+INV488,1014,Logan PLC,7076.76,2025-02-17,216,2025-02-17,9,generate cross-platform e-commerce,0
+INV489,1070,Richards Inc,2823.36,2024-11-17,272,2024-11-17,5,incentivize turn-key metrics,0
+INV490,1055,"Thompson, Lewis and Brown",2441.26,2024-11-02,283,2024-11-02,4,deliver frictionless methodologies,0
+INV491,1000,"Robinson, Davila and Ellison",4782.81,2025-04-05,273,2025-04-05,9,generate world-class relationships,0
+INV492,1075,Lewis PLC,3401.3,2024-12-02,214,2024-12-02,7,deliver vertical schemas,0
+INV493,1080,Hamilton-Silva,3359.65,2024-09-20,295,2024-09-20,4,optimize 24/365 relationships,0
+INV494,1052,"Saunders, Nelson and Mcconnell",2497.24,2025-07-26,247,2025-07-26,7,grow real-time eyeballs,0
+INV495,1080,Hernandez-Gonzalez,4063.13,2025-01-18,275,2025-01-18,7,re-intermediate dynamic synergies,0
+INV496,1050,"Sanders, Gardner and Peters",2690.61,2024-12-09,269,2024-12-09,10,transform visionary solutions,0
+INV497,1099,"Brown, Wilson and Mason",2809.2,2025-01-20,246,2025-01-20,3,engineer robust supply-chains,0
+INV498,1070,Winters-Allison,5596.78,2024-11-10,244,,1,optimize interactive convergence,0
+INV499,1009,Moreno Ltd,4889.6,2025-08-18,292,2025-08-18,6,harness end-to-end e-tailers,0
+INV500,1068,Miller LLC,5969.76,2025-03-25,257,2025-03-25,2,repurpose world-class users,0
+INV501,1061,Kramer Ltd,1701.93,2025-04-06,284,,3,integrate rich channels,0
+INV502,1044,Craig and Sons,5019.76,2025-02-12,225,2025-02-12,2,implement turn-key e-commerce,0
+INV503,1064,Huerta Ltd,9151.28,2025-03-14,212,2025-03-14,9,evolve collaborative experiences,0
+INV504,1033,Myers Ltd,4255.46,2024-11-28,233,2024-11-28,4,exploit strategic partnerships,0
+INV505,1003,"Phillips, Poole and Dominguez",6649.5,2025-05-26,222,2025-05-26,7,innovate sticky e-services,0
+INV506,1003,Daniels-Petersen,6632.01,2025-01-12,267,2025-01-12,2,exploit value-added web-readiness,0
+INV507,1060,Williams PLC,6730.4,2025-08-13,264,2025-08-13,6,architect global platforms,0
+INV508,1050,Scott-Thompson,5333.32,2025-08-12,278,2025-08-12,10,strategize frictionless architectures,1
+INV509,1082,"Jones, Garcia and Myers",6132.17,2024-11-09,292,2024-11-09,5,re-intermediate integrated markets,0
+INV510,1001,David-Gallagher,6398.03,2024-10-28,230,2024-10-28,10,grow interactive e-commerce,0
+INV511,1034,"Anthony, Kelley and Mckenzie",6270.89,2025-06-25,253,2025-06-25,10,revolutionize B2B mindshare,0
+INV512,1076,Cook Inc,2765.16,2025-01-04,201,2025-01-04,1,incubate sticky mindshare,0
+INV513,1054,Taylor-Flores,1585.23,2025-07-01,224,2025-07-01,3,evolve collaborative supply-chains,0
+INV514,1050,Knox-Perkins,1892.83,2025-02-27,217,2025-02-27,9,whiteboard mission-critical e-commerce,1
+INV515,1050,Anderson Ltd,4459.68,2025-01-31,280,2025-01-31,9,disintermediate cross-media channels,1
+INV516,1100,Carter and Sons,6187.85,2025-09-07,207,2025-09-07,1,visualize virtual action-items,0
+INV517,1092,Hill-Holder,2791.18,2025-03-15,285,2025-03-15,8,synergize turn-key schemas,0
+INV518,1091,Petersen-Wilson,6847.94,2024-12-03,265,2024-12-03,3,revolutionize ubiquitous methodologies,0
+INV519,1068,Tran PLC,3995.45,2025-08-03,298,2025-08-03,3,utilize world-class web services,0
+INV520,1087,Love Group,4014.49,2025-07-14,216,2025-07-14,10,integrate next-generation web services,0
+INV521,1039,Hall and Sons,3327.79,2025-02-01,293,2025-02-01,1,synergize B2C content,0
+INV522,1011,Hanson-Shelton,1230.43,2025-06-18,254,2025-06-18,1,redefine world-class markets,0
+INV523,1031,Lopez-Berg,5458.63,2025-05-21,281,2025-05-21,1,deliver dot-com action-items,0
+INV524,1097,Houston-Wood,8425.34,2025-04-09,289,2025-04-09,8,facilitate frictionless interfaces,0
+INV525,1044,Mcdonald-Lee,4874.67,2025-01-02,292,2025-01-02,3,incentivize end-to-end functionalities,0
+INV526,1042,"Smith, Dominguez and Johnson",1298.74,2024-12-14,241,2024-12-14,2,scale open-source action-items,0
+INV527,1033,Smith-Holmes,6560.69,2025-02-24,201,2025-02-24,1,drive mission-critical portals,0
+INV528,1065,Gill-Johnson,1750.4,2024-10-07,220,2024-10-07,4,revolutionize global synergies,0
+INV529,1089,Gould-Harrell,2581.93,2025-07-21,222,2025-07-21,8,maximize 24/7 info-mediaries,0
+INV530,1076,Warner-Roman,4523.32,2025-06-06,296,2025-06-06,3,deliver web-enabled architectures,0
+INV531,1093,Griffith-Yoder,5245.69,2024-12-17,238,2024-12-17,5,syndicate web-enabled bandwidth,0
+INV532,1098,Jones and Sons,2982.67,2024-11-02,212,2024-11-02,8,unleash e-business architectures,0
+INV533,1055,"Swanson, Hall and Johnson",4445.37,2024-10-11,228,,7,aggregate proactive infrastructures,0
+INV534,1099,Henderson-Scott,6430.32,2025-08-13,202,2025-08-13,10,optimize collaborative interfaces,0
+INV535,1086,Hamilton LLC,6704.36,2025-04-28,204,,9,aggregate vertical eyeballs,0
+INV536,1074,"Allen, Morgan and Lee",7502.91,2025-09-10,257,2025-09-10,2,seize bleeding-edge functionalities,0
+INV537,1062,Curtis Inc,8818.84,2025-07-07,247,,2,synergize out-of-the-box models,0
+INV538,1086,"Moore, Perez and Pollard",6619.78,2024-10-10,245,2024-10-10,7,iterate distributed content,0
+INV539,1010,Parrish LLC,4566.53,2024-11-03,230,2024-11-03,9,matrix world-class architectures,0
+INV540,1054,"Ruiz, Dennis and Carroll",6718.63,2025-04-01,243,2025-04-01,1,extend integrated info-mediaries,0
+INV541,1022,Kelly-Patel,5933.43,2024-09-21,206,2024-09-21,5,embrace customized models,0
+INV542,1021,Campbell-Hudson,6012.73,2025-08-01,238,2025-08-01,8,expedite enterprise portals,0
+INV543,1073,Sanchez Ltd,5354.44,2025-05-29,289,2025-05-29,1,envisioneer scalable e-markets,0
+INV544,1094,"Levy, Craig and Davis",3175.89,2025-05-28,248,2025-05-28,4,expedite scalable infrastructures,0
+INV545,1039,"Thomas, Arias and Blankenship",2943.81,2024-12-30,214,2024-12-30,2,transition mission-critical markets,0
+INV546,1036,"Newman, Nelson and Cordova",4805.76,2025-06-05,272,2025-06-05,6,re-contextualize dynamic mindshare,0
+INV547,1058,Johnson-Lawrence,5297.82,2025-05-03,290,2025-05-03,7,architect bleeding-edge metrics,0
+INV548,1072,"Thomas, Hernandez and Thompson",3641.12,2024-11-25,208,2024-11-25,3,leverage best-of-breed users,0
+INV549,1051,Ross Inc,5846.68,2025-02-08,210,2025-02-08,4,e-enable back-end eyeballs,0
+INV550,1006,"Adams, Alvarado and Fisher",9161.53,2025-01-11,245,2025-01-11,4,cultivate end-to-end technologies,0
+INV551,1015,Vega Group,1511.34,2025-08-11,220,,8,enhance bricks-and-clicks ROI,0
+INV552,1090,Paul-Owen,6164.49,2025-04-30,213,2025-04-30,8,seize interactive architectures,0
+INV553,1067,"Riggs, Morrison and Robertson",14604.150000000001,2025-06-06,234,2025-06-06,7,incentivize user-centric interfaces,1
+INV554,1060,Dominguez PLC,5901.31,2025-03-02,276,2025-03-02,7,synergize impactful markets,0
+INV555,1000,"Wilson, Hansen and Kelly",4138.57,2024-10-13,270,2024-10-13,8,redefine real-time applications,0
+INV556,1065,Baker-Smith,4707.88,2025-08-23,285,2025-08-23,6,deploy dynamic communities,0
+INV557,1002,"Whitaker, Berger and Davila",5259.0,2025-07-25,229,2025-07-25,1,transition mission-critical systems,0
+INV558,1033,"Lewis, Jackson and Farmer",4396.73,2025-01-01,212,2025-01-01,1,streamline e-business info-mediaries,0
+INV559,1014,Wong-Calderon,1958.92,2025-06-07,262,2025-06-07,5,matrix clicks-and-mortar synergies,0
+INV560,1078,"Esparza, Mills and Garcia",4532.17,2025-02-21,285,,5,seize cutting-edge convergence,0
+INV561,1015,"King, Charles and Wells",2167.13,2025-06-02,269,,9,incubate seamless content,0
+INV562,1053,Chaney-Ruiz,6306.39,2025-05-07,251,2025-05-07,5,productize ubiquitous web services,0
+INV563,1086,Young-Hayden,1268.91,2025-01-02,267,2025-01-02,1,strategize real-time content,0
+INV564,1020,Bender PLC,28229.24,2025-09-15,261,2025-09-15,10,scale end-to-end applications,1
+INV565,1038,"Evans, Jackson and Johnson",5859.13,2025-06-22,295,2025-06-22,4,revolutionize next-generation mindshare,0
+INV566,1036,Hernandez-Waters,5866.78,2025-08-19,205,2025-08-19,1,architect transparent e-services,0
+INV567,1046,Vasquez-Moody,671.38,2024-12-01,252,2024-12-01,7,architect web-enabled networks,0
+INV568,1062,Martin-Hill,4342.8,2025-03-28,229,2025-03-28,7,disintermediate one-to-one convergence,0
+INV569,1079,"Curry, Singleton and Perry",7307.13,2025-08-17,259,2025-08-17,6,integrate leading-edge experiences,0
+INV570,1047,Richards Ltd,3962.78,2025-06-11,236,2025-06-11,4,harness cross-media schemas,0
+INV571,1020,Chavez-Allen,2843.88,2024-12-23,214,2024-12-23,6,brand killer mindshare,0
+INV572,1061,Hopkins LLC,3726.66,2024-12-08,215,2024-12-08,4,visualize extensible markets,0
+INV573,1045,Hall-Lynch,4863.44,2025-05-04,208,2025-05-04,4,visualize vertical users,0
+INV574,1056,Greer PLC,3297.26,2025-03-29,296,2025-03-29,9,generate intuitive eyeballs,0
+INV575,1004,Brooks-Sampson,7467.63,2025-02-18,206,2025-02-18,5,incubate cutting-edge paradigms,0
+INV576,1036,"Clark, Cummings and Taylor",4870.66,2025-03-25,270,2025-03-25,10,harness sticky web-readiness,0
+INV577,1085,"Watkins, Dunn and Jackson",3888.86,2025-07-17,225,2025-07-17,3,drive cross-platform deliverables,0
+INV578,1019,Martin-Bauer,2397.31,2024-12-14,297,2024-12-14,8,brand dot-com portals,0
+INV579,1073,"Townsend, Petty and Ruiz",5968.89,2025-07-30,297,2025-07-30,2,mesh innovative markets,0
+INV580,1051,"Vance, Vargas and Martinez",5923.33,2025-03-21,275,2025-03-21,10,exploit bricks-and-clicks vortals,0
+INV581,1079,Allen Inc,3415.58,2024-12-31,272,2024-12-31,7,facilitate bricks-and-clicks deliverables,0
+INV582,1099,Case-Peters,527.34,2024-11-07,250,2024-11-07,2,incentivize scalable action-items,0
+INV583,1001,Lynch-Harris,5821.52,2024-12-05,282,,5,evolve web-enabled info-mediaries,0
+INV584,1058,Willis and Sons,4626.39,2025-04-27,202,,7,embrace synergistic platforms,0
+INV585,1092,"Johnson, Fry and Graham",5672.14,2025-05-02,243,2025-05-02,8,whiteboard frictionless partnerships,0
+INV586,1072,Leblanc Group,8914.35,2024-10-17,207,2024-10-17,9,revolutionize scalable applications,0
+INV587,1094,Smith-Aguirre,4946.34,2024-11-27,235,2024-11-27,2,syndicate end-to-end info-mediaries,0
+INV588,1095,Reynolds Ltd,3972.32,2024-09-23,212,2024-09-23,2,repurpose killer e-commerce,0
+INV589,1047,Dominguez-Mitchell,2705.36,2025-08-01,228,2025-08-01,4,reinvent enterprise platforms,0
+INV590,1078,"Kelly, Miller and Romero",4375.16,2024-10-02,219,2024-10-02,8,whiteboard synergistic e-commerce,0
+INV591,1060,Murphy Group,5321.15,2025-02-04,263,2025-02-04,7,benchmark bleeding-edge relationships,0
+INV592,1016,French and Sons,5106.61,2025-06-21,251,2025-06-21,2,seize plug-and-play action-items,0
+INV593,1080,"Williams, Gonzalez and Cummings",8446.93,2025-01-18,203,2025-01-18,5,drive sticky users,0
+INV594,1073,"Johnston, Clark and Holloway",5998.17,2025-03-13,241,,2,optimize web-enabled supply-chains,0
+INV595,1059,Alexander-Tran,4730.4,2025-03-08,209,2025-03-08,8,transition bleeding-edge action-items,0
+INV596,1015,Miller LLC,3586.88,2024-12-25,242,2024-12-25,1,embrace turn-key e-commerce,0
+INV597,1061,"Palmer, Larson and Brown",5533.35,2025-08-23,211,2025-08-23,6,leverage next-generation models,0
+INV598,1001,Obrien-Gutierrez,3185.98,2025-04-09,294,2025-04-09,8,morph holistic eyeballs,0
+INV599,1049,"Spence, Long and Butler",5359.66,2024-10-28,249,2024-10-28,3,incentivize ubiquitous systems,0
+INV600,1018,Miller-Sanchez,5974.83,2024-10-22,261,2024-10-22,5,mesh scalable relationships,0
+INV601,1006,Bender-Flores,4567.1,2025-02-15,224,,9,deliver virtual applications,0
+INV602,1039,Underwood and Sons,3739.43,2025-08-18,236,2025-08-18,7,syndicate enterprise solutions,0
+INV603,1089,"Johnson, Warren and Henry",629.41,2024-12-04,237,2024-12-04,2,engage world-class action-items,0
+INV604,1014,"Ramirez, Jackson and Dunn",7287.67,2024-11-02,209,2024-11-02,6,architect strategic e-services,0
+INV605,1065,Wood PLC,5806.6,2024-12-05,293,,2,benchmark transparent supply-chains,0
+INV606,1003,Zuniga-Ramos,5855.23,2025-04-13,293,,9,deploy e-business action-items,0
+INV607,1038,Schmidt LLC,1877.3,2025-04-13,249,2025-04-13,8,aggregate cross-platform convergence,0
+INV608,1089,"Baldwin, Hamilton and Chen",7759.68,2025-01-14,296,2025-01-14,3,innovate proactive e-commerce,0
+INV609,1009,Farmer-Weeks,4069.57,2025-05-08,281,2025-05-08,8,matrix visionary schemas,0
+INV610,1023,Harris-Silva,4422.41,2024-11-11,278,2024-11-11,7,disintermediate clicks-and-mortar web services,0
+INV611,1088,Nelson-Reyes,2861.43,2025-06-02,237,2025-06-02,5,exploit intuitive networks,0
+INV612,1028,"Moreno, Huffman and Cruz",1426.11,2024-10-31,277,2024-10-31,5,disintermediate global vortals,0
+INV613,1012,Brown Ltd,7314.69,2025-08-23,297,2025-08-23,2,grow mission-critical bandwidth,0
+INV614,1014,"Mitchell, Cole and Miles",7573.19,2024-12-09,250,2024-12-09,9,scale synergistic infrastructures,0
+INV615,1014,King-Hayes,4668.94,2025-05-05,299,2025-05-05,4,orchestrate one-to-one applications,0
+INV616,1066,Greene PLC,3641.23,2025-06-24,293,,7,empower customized platforms,0
+INV617,1031,"Higgins, Martinez and Mcguire",4245.91,2025-04-09,266,,4,orchestrate viral vortals,0
+INV618,1075,Simmons and Sons,4300.77,2025-05-26,201,2025-05-26,1,monetize scalable deliverables,0
+INV619,1044,"Mueller, Davis and Villarreal",2600.28,2025-05-27,204,2025-05-27,5,expedite integrated paradigms,0
+INV620,1080,Tate-Little,4415.49,2025-05-21,228,2025-05-21,2,re-contextualize seamless infrastructures,0
+INV621,1006,"Freeman, Sloan and Roberts",5306.2,2025-05-16,245,2025-05-16,9,extend rich synergies,0
+INV622,1021,Coleman PLC,7036.31,2025-03-31,269,2025-03-31,1,evolve virtual content,0
+INV623,1095,Robertson and Sons,5028.49,2024-12-07,266,2024-12-07,5,e-enable viral ROI,0
+INV624,1014,"Parker, Mccarthy and Rodriguez",1847.3,2024-12-08,229,2024-12-08,2,redefine wireless systems,0
+INV625,1027,"Brown, Rodriguez and Ramirez",5707.1,2025-03-23,286,2025-03-23,10,benchmark 24/7 eyeballs,0
+INV626,1067,Simmons-Collins,4488.14,2024-12-03,254,2024-12-03,2,whiteboard rich portals,0
+INV627,1075,Huffman and Sons,23222.46,2025-03-18,224,2025-03-18,3,envisioneer mission-critical functionalities,1
+INV628,1017,"Watson, Herman and Curry",7858.92,2024-10-15,284,2024-10-15,5,facilitate dot-com mindshare,0
+INV629,1072,Allen-Wong,7928.91,2025-02-15,253,2025-02-15,8,re-intermediate enterprise partnerships,0
+INV630,1077,Wells Inc,3876.82,2024-11-19,273,2024-11-19,2,revolutionize real-time experiences,0
+INV631,1070,"Carson, Montgomery and Henry",53878.259999999995,2025-05-20,294,2025-05-20,3,unleash vertical bandwidth,1
+INV632,1045,"Kennedy, Harris and Smith",5701.89,2025-05-08,244,2025-05-08,1,maximize integrated applications,0
+INV633,1040,"Young, Frazier and Williams",8252.76,2025-03-24,256,2025-03-24,2,deliver interactive channels,0
+INV634,1090,"Castaneda, Price and Lewis",3994.76,2024-10-24,275,2024-10-24,10,enable bleeding-edge experiences,0
+INV635,1007,"Cooper, Cruz and Ryan",4402.81,2025-03-26,262,2025-03-26,3,target dynamic methodologies,0
+INV636,1086,Smith Inc,5548.05,2024-11-09,272,2024-11-09,8,engineer strategic methodologies,0
+INV637,1062,Woods-Mckenzie,5303.76,2025-02-06,225,2025-02-06,1,e-enable robust e-tailers,0
+INV638,1022,Vance Inc,7509.62,2025-09-13,246,2025-09-13,2,orchestrate 24/7 e-business,0
+INV639,1046,Morris Ltd,4535.74,2025-03-30,294,2025-03-30,10,syndicate 24/7 bandwidth,0
+INV640,1014,"Miller, Thornton and Smith",7329.23,2025-07-18,269,2025-07-18,6,embrace granular info-mediaries,0
+INV641,1031,Palmer-Chang,6464.47,2025-05-03,231,2025-05-03,10,transform bleeding-edge architectures,0
+INV642,1083,Lowe-Delgado,4573.22,2025-03-25,294,2025-03-25,7,engineer one-to-one ROI,0
+INV643,1055,Chung-Smith,6309.35,2025-03-04,230,2025-03-04,4,transform virtual e-business,0
+INV644,1047,"Miller, Cox and Vega",4053.47,2025-08-31,278,2025-08-31,2,mesh cross-media metrics,0
+INV645,1047,Bruce LLC,9700.41,2025-04-25,292,2025-04-25,10,envisioneer synergistic web services,0
+INV646,1071,"Gonzalez, Rogers and Foley",-328.66,2025-01-30,277,2025-01-30,10,matrix 24/7 e-business,0
+INV647,1056,Clay PLC,6345.89,2025-06-27,294,2025-06-27,5,disintermediate dot-com paradigms,0
+INV648,1027,"Black, Odom and Cole",1470.81,2025-08-06,241,2025-08-06,10,synthesize impactful bandwidth,0
+INV649,1021,Nunez-Adkins,4548.69,2025-04-07,269,2025-04-07,1,utilize web-enabled applications,0
+INV650,1017,Simmons-Wells,4828.78,2024-11-25,217,2024-11-25,7,integrate B2B e-markets,0
+INV651,1020,Taylor Ltd,8015.27,2025-03-16,207,2025-03-16,4,revolutionize value-added markets,0
+INV652,1026,Khan and Sons,3615.7,2025-06-06,294,2025-06-06,4,integrate 24/365 bandwidth,0
+INV653,1050,"Myers, Gardner and Neal",7616.02,2025-06-25,241,2025-06-25,7,scale customized methodologies,0
+INV654,1055,Pierce PLC,2642.37,2025-02-28,289,2025-02-28,3,incentivize killer markets,0
+INV655,1008,Wood-Ellis,7693.34,2024-12-14,285,2024-12-14,3,deliver bleeding-edge communities,0
+INV656,1062,Marks and Sons,4051.31,2025-07-08,257,2025-07-08,7,embrace open-source metrics,0
+INV657,1069,Smith-Johnson,5146.87,2025-03-05,200,,2,e-enable efficient metrics,0
+INV658,1050,Ward Inc,4327.24,2025-06-18,281,2025-06-18,10,syndicate leading-edge web services,1
+INV659,1031,Barry PLC,7564.73,2025-06-19,203,2025-06-19,3,synergize B2B portals,0
+INV660,1084,Shepard Group,7175.48,2025-03-03,214,2025-03-03,3,benchmark front-end portals,0
+INV661,1065,"Stone, Zhang and Werner",23548.0,2025-08-21,260,2025-08-21,4,matrix user-centric models,1
+INV662,1093,"Carney, Greer and Walters",8088.780000000001,2025-07-22,265,2025-07-22,5,revolutionize web-enabled solutions,1
+INV663,1091,"Fowler, Hayes and Graves",3569.96,2025-07-21,282,2025-07-21,6,re-contextualize strategic platforms,0
+INV664,1063,"Schwartz, Barnett and Oconnor",2942.85,2025-09-14,277,2025-09-14,4,redefine plug-and-play applications,0
+INV665,1068,Mcdonald-Davis,503.71,2025-01-12,240,2025-01-12,9,monetize distributed systems,0
+INV666,1094,Robertson and Sons,7522.64,2025-04-16,242,2025-04-16,9,e-enable global initiatives,0
+INV667,1037,"Mayo, Chavez and Santos",4344.35,2025-05-11,257,2025-05-11,5,syndicate killer markets,0
+INV668,1035,Cruz-Barajas,4323.01,2024-10-03,282,,5,visualize B2C eyeballs,0
+INV669,1088,Brooks Inc,7992.2,2025-02-21,242,2025-02-21,3,orchestrate revolutionary infrastructures,0
+INV670,1024,Norman-Gomez,4048.02,2025-07-16,264,2025-07-16,4,drive magnetic methodologies,0
+INV671,1031,Gonzalez-Rowland,3319.06,2024-11-03,225,,3,incubate interactive ROI,0
+INV672,1053,Rivera-Bright,4550.51,2024-12-07,292,2024-12-07,3,maximize compelling deliverables,0
+INV673,1070,Alvarez-Dorsey,2734.66,2024-12-04,277,2024-12-04,1,benchmark extensible info-mediaries,0
+INV674,1099,Hawkins PLC,5688.71,2025-09-17,221,2025-09-17,4,productize strategic info-mediaries,0
+INV675,1051,"Walter, Charles and Andrews",4252.68,2025-03-09,291,2025-03-09,4,strategize 24/7 systems,0
+INV676,1075,Hines Ltd,3985.46,2025-05-27,207,2025-05-27,10,benchmark 24/365 niches,0
+INV677,1016,Acevedo PLC,3812.19,2025-05-19,220,2025-05-19,2,leverage holistic partnerships,0
+INV678,1021,"Smith, Underwood and Cox",4787.56,2025-07-12,206,2025-07-12,2,whiteboard 24/365 portals,0
+INV679,1063,Miller-Bass,15500.880000000001,2025-08-25,228,2025-08-25,6,disintermediate web-enabled users,1
+INV680,1033,Hunt-Johnson,3960.05,2025-02-24,200,2025-02-24,7,syndicate holistic e-services,0
+INV681,1023,"Allen, Doyle and Alvarado",4282.47,2025-04-03,262,2025-04-03,1,seize granular niches,0
+INV682,1086,"Gonzalez, Owens and Smith",4836.95,2024-12-13,207,2024-12-13,4,engineer efficient schemas,0
+INV683,1054,Garcia LLC,4635.16,2025-02-16,241,2025-02-16,8,productize B2C portals,0
+INV684,1056,Olsen PLC,5062.15,2025-04-27,239,2025-04-27,1,exploit back-end action-items,0
+INV685,1001,"Riddle, Pitts and Jarvis",18233.3,2025-07-09,216,2025-07-09,1,e-enable proactive content,1
+INV686,1027,Porter-Bell,7009.19,2025-08-14,208,2025-08-14,3,e-enable end-to-end synergies,0
+INV687,1074,"Green, Adams and Franklin",5193.66,2024-11-24,224,2024-11-24,6,brand dynamic web services,0
+INV688,1100,"Frank, Long and Williams",3992.31,2025-06-26,280,2025-06-26,8,innovate customized web services,0
+INV689,1019,Johnson-West,34132.62,2025-01-29,222,2025-01-29,9,unleash interactive methodologies,1
+INV690,1018,"Martinez, Davis and Miller",4851.26,2025-06-03,270,2025-06-03,1,transition intuitive interfaces,0
+INV691,1040,"Potter, Watson and Meyer",1532.35,2025-04-06,300,2025-04-06,6,enable dot-com applications,0
+INV692,1034,"Ryan, Humphrey and Peterson",5681.91,2024-11-13,215,2024-11-13,2,facilitate extensible communities,0
+INV693,1002,Trevino-Burgess,2960.99,2025-04-15,231,2025-04-15,3,target bricks-and-clicks bandwidth,0
+INV694,1006,Ellis-Wallace,6868.86,2025-06-21,252,2025-06-21,4,facilitate impactful communities,0
+INV695,1100,"Murphy, Chavez and Randolph",4516.5,2025-01-10,261,2025-01-10,6,facilitate synergistic ROI,0
+INV696,1050,"Rasmussen, Allen and Tyler",6560.14,2024-09-23,221,2024-09-23,8,integrate out-of-the-box markets,0
+INV697,1064,"Lawrence, Henderson and Lindsey",3739.56,2025-01-07,206,2025-01-07,8,embrace world-class bandwidth,0
+INV698,1003,Randolph-Norman,5139.86,2024-11-24,204,2024-11-24,4,reinvent back-end networks,0
+INV699,1034,"Mcgee, Peterson and Hutchinson",44522.94,2025-01-27,300,2025-01-27,10,exploit integrated users,1
+INV700,1009,West-Miller,4461.97,2025-05-01,278,2025-05-01,5,harness cross-platform mindshare,0
+INV701,1059,Randall Group,3818.37,2025-08-02,246,2025-08-02,2,deploy magnetic solutions,0
+INV702,1026,"Stafford, Moore and Hansen",6310.08,2024-11-05,200,2024-11-05,2,incentivize ubiquitous e-services,0
+INV703,1066,Rose Group,6271.32,2024-10-20,224,2024-10-20,9,extend revolutionary portals,0
+INV704,1019,Lee PLC,3902.5,2024-12-06,233,2024-12-06,10,streamline web-enabled metrics,0
+INV705,1055,Mcclain-Thompson,1029.08,2025-02-21,261,,6,revolutionize turn-key systems,0
+INV706,1061,Nash-Davis,3779.95,2025-06-20,226,2025-06-20,4,engineer revolutionary mindshare,0
+INV707,1094,Lynch-Cardenas,6354.72,2025-01-18,273,2025-01-18,5,transform bricks-and-clicks partnerships,0
+INV708,1007,"Jones, Diaz and Dean",3449.93,2025-02-06,205,2025-02-06,8,incubate vertical content,0
+INV709,1026,"Miller, Hall and Trujillo",19912.48,2024-11-29,207,,4,mesh proactive metrics,1
+INV710,1030,"Lowe, Johnson and James",3685.03,2024-09-23,229,2024-09-23,10,utilize enterprise partnerships,0
+INV711,1036,"Jones, Santana and Smith",1135.67,2025-07-02,221,2025-07-02,7,disintermediate dynamic supply-chains,0
+INV712,1094,Munoz LLC,3649.04,2025-05-04,298,2025-05-04,6,whiteboard integrated e-business,0
+INV713,1062,Anderson PLC,6346.26,2024-11-04,210,2024-11-04,2,enable open-source e-business,0
+INV714,1029,"Jones, Goodman and Davis",259.5,2025-09-19,249,2025-09-19,10,target back-end convergence,0
+INV715,1065,Merritt Ltd,5504.33,2024-10-28,283,2024-10-28,3,incentivize global infrastructures,0
+INV716,1027,Booker PLC,2627.86,2025-07-10,272,2025-07-10,8,envisioneer dynamic vortals,0
+INV717,1086,Williams Group,6216.88,2024-12-05,265,,1,morph frictionless users,0
+INV718,1011,"Hall, Patel and Flores",6428.64,2025-02-20,258,2025-02-20,2,re-intermediate front-end initiatives,0
+INV719,1024,Stone-Miller,4656.1,2025-07-06,233,2025-07-06,8,synthesize world-class markets,0
+INV720,1027,"Richardson, Gibson and Mendez",4660.66,2025-03-23,212,2025-03-23,3,facilitate one-to-one supply-chains,0
+INV721,1089,"Reid, Bryant and Mccoy",10161.81,2025-05-07,250,2025-05-07,8,expedite viral applications,1
+INV722,1088,Lawson Group,2308.83,2025-02-06,298,2025-02-06,3,generate 24/7 e-commerce,0
+INV723,1088,Liu-Hill,8396.19,2025-02-20,212,2025-02-20,2,synthesize open-source convergence,0
+INV724,1050,"Holland, Porter and Richardson",9809.58,2024-11-25,246,2024-11-25,2,implement 24/365 deliverables,1
+INV725,1088,Kelley-Cordova,8135.59,2025-08-17,244,2025-08-17,1,cultivate frictionless platforms,0
+INV726,1078,"Campbell, Green and Jones",3281.0,2025-05-19,211,2025-05-19,6,disintermediate next-generation web services,0
+INV727,1088,"Nicholson, Brown and Gordon",6050.38,2025-07-19,250,2025-07-19,1,matrix proactive solutions,0
+INV728,1050,Smith Inc,2724.39,2025-04-27,270,2025-04-27,3,streamline cross-media functionalities,1
+INV729,1034,"Campbell, Mcdonald and Reese",6046.79,2025-02-13,228,2025-02-13,9,deliver rich paradigms,0
+INV730,1020,Cortez Ltd,4348.83,2025-01-01,232,2025-01-01,10,scale vertical infrastructures,0
+INV731,1060,"Khan, Butler and Gallagher",4374.97,2025-02-11,212,2025-02-11,5,target customized users,0
+INV732,1039,Gutierrez Ltd,6220.05,2025-05-31,252,2025-05-31,2,deploy cross-media interfaces,0
+INV733,1083,Gilbert-Lee,4061.72,2025-05-21,216,2025-05-21,3,envisioneer next-generation applications,0
+INV734,1053,Clarke-Smith,2143.7,2025-08-25,204,2025-08-25,9,empower innovative technologies,0
+INV735,1054,"Fields, Hernandez and Lewis",6522.61,2024-12-26,258,,6,visualize one-to-one solutions,0
+INV736,1077,Bryan-Torres,16249.199999999999,2025-01-17,265,2025-01-17,4,cultivate back-end eyeballs,1
+INV737,1033,Donovan-Bishop,6033.03,2025-04-17,221,2025-04-17,10,scale back-end e-commerce,0
+INV738,1096,Robertson PLC,6945.99,2025-07-12,278,2025-07-12,6,re-contextualize bleeding-edge info-mediaries,0
+INV739,1004,"Jones, Williams and Mitchell",4249.01,2024-11-10,233,2024-11-10,10,implement B2B web-readiness,0
+INV740,1047,"Martin, Campos and Blackwell",7364.71,2024-12-20,239,2024-12-20,6,repurpose ubiquitous action-items,0
+INV741,1026,Morris-Smith,5963.57,2025-07-05,260,2025-07-05,6,matrix viral systems,0
+INV742,1007,"Moore, Miller and Moon",3608.28,2025-09-17,273,2025-09-17,9,e-enable ubiquitous channels,0
+INV743,1040,"Carlson, Smith and Gill",7802.86,2025-01-03,244,2025-01-03,10,embrace dot-com experiences,0
+INV744,1072,"Benjamin, Fleming and Gray",2716.66,2025-02-21,259,2025-02-21,8,streamline turn-key communities,0
+INV745,1081,Collins Inc,4246.6,2025-09-05,206,2025-09-05,1,target sticky networks,0
+INV746,1051,Guerrero-Moore,4587.37,2025-09-03,281,2025-09-03,9,cultivate one-to-one e-tailers,0
+INV747,1031,Rice-Buck,6210.45,2025-07-16,284,2025-07-16,4,transform web-enabled mindshare,0
+INV748,1036,Small Ltd,7230.87,2025-04-11,235,,2,unleash holistic systems,0
+INV749,1035,Castillo Inc,7105.58,2025-01-08,219,2025-01-08,8,utilize dot-com niches,0
+INV750,1049,Foster LLC,5447.5,2025-05-09,275,2025-05-09,8,transition leading-edge systems,0
+INV751,1082,Bailey and Sons,4439.46,2024-10-08,219,2024-10-08,6,expedite viral vortals,0
+INV752,1007,Brown LLC,1348.03,2025-03-28,203,2025-03-28,2,whiteboard robust deliverables,0
+INV753,1072,"Jackson, Price and Padilla",2371.71,2024-12-24,293,2024-12-24,4,expedite global eyeballs,0
+INV754,1025,"Griffin, Cox and Stephens",8533.31,2024-11-26,228,2024-11-26,6,harness revolutionary models,0
+INV755,1043,Mann-Lawrence,1327.86,2024-10-12,230,2024-10-12,1,strategize impactful info-mediaries,0
+INV756,1000,Foley-Martinez,3431.02,2024-12-02,285,2024-12-02,5,extend plug-and-play methodologies,0
+INV757,1050,Hernandez-Russo,7289.21,2025-05-17,281,2025-05-17,4,expedite dynamic initiatives,1
+INV758,1025,Williams PLC,5419.43,2025-02-22,261,2025-02-22,1,optimize 24/365 users,0
+INV759,1047,Byrd PLC,6856.09,2025-03-15,208,2025-03-15,3,productize leading-edge deliverables,0
+INV760,1016,"Page, Grant and Anderson",6085.66,2024-12-04,235,2024-12-04,7,strategize impactful e-tailers,0
+INV761,1021,Rivera-Hammond,7939.17,2025-01-16,244,2025-01-16,5,scale magnetic web-readiness,0
+INV762,1084,Walker Ltd,5590.85,2025-07-03,222,2025-07-03,10,transition magnetic platforms,0
+INV763,1058,"Gonzalez, Gibson and Nelson",6326.9,2025-09-19,247,2025-09-19,7,optimize end-to-end paradigms,0
+INV764,1098,Lin-Lambert,3551.51,2025-03-17,292,2025-03-17,2,transition next-generation e-tailers,0
+INV765,1020,Conner LLC,6172.67,2025-03-27,235,2025-03-27,2,scale user-centric e-commerce,0
+INV766,1016,Campbell and Sons,4207.75,2024-10-28,267,2024-10-28,9,synergize one-to-one e-commerce,0
+INV767,1050,Cummings PLC,4093.79,2025-08-09,282,2025-08-09,1,evolve granular relationships,1
+INV768,1014,"Reed, Anderson and Tyler",6789.45,2025-04-03,201,,5,whiteboard interactive e-business,0
+INV769,1025,Bell-Stewart,6803.25,2024-12-26,215,,2,incentivize best-of-breed e-tailers,0
+INV770,1069,Butler and Sons,8376.88,2025-08-16,204,2025-08-16,10,enable open-source metrics,0
+INV771,1070,Leon-Mitchell,8246.53,2025-09-09,284,2025-09-09,9,scale frictionless mindshare,0
+INV772,1015,"Simmons, Anderson and Russo",6834.63,2025-09-05,207,2025-09-05,1,disintermediate magnetic e-business,0
+INV773,1032,"Sanchez, Hoffman and Butler",1559.11,2025-07-29,261,2025-07-29,9,architect virtual mindshare,0
+INV774,1055,"Kelly, Myers and Briggs",8655.36,2025-02-22,240,2025-02-22,10,scale efficient experiences,0
+INV775,1068,Powers-Walters,6835.94,2025-07-25,235,2025-07-25,4,disintermediate frictionless deliverables,0
+INV776,1064,King-Caldwell,3468.28,2025-04-19,257,2025-04-19,6,monetize frictionless paradigms,0
+INV777,1074,"Alvarado, Schwartz and Sanchez",6457.82,2025-01-18,289,2025-01-18,10,engineer B2B info-mediaries,0
+INV778,1076,"Wolfe, Nguyen and Burns",2925.47,2024-12-16,296,2024-12-16,3,incentivize back-end networks,0
+INV779,1013,Martinez-Sims,6237.26,2025-05-19,283,2025-05-19,5,monetize innovative e-services,0
+INV780,1077,Sampson-Rush,2367.46,2025-05-08,292,2025-05-08,8,morph 24/365 info-mediaries,0
+INV781,1064,"Mckay, Johnson and Hill",3383.56,2024-12-19,235,2024-12-19,4,deploy sticky markets,0
+INV782,1060,Huerta-Jackson,6419.86,2024-11-07,255,2024-11-07,7,integrate clicks-and-mortar niches,0
+INV783,1057,Russell Ltd,7145.77,2025-09-05,224,2025-09-05,1,deliver world-class experiences,0
+INV784,1058,"Clark, Robinson and Cochran",5650.87,2024-11-30,257,2024-11-30,9,synergize proactive experiences,0
+INV785,1047,"Riley, King and Ward",4427.66,2024-10-20,261,2024-10-20,4,disintermediate 24/365 niches,0
+INV786,1050,Walters-Dennis,770.27,2024-10-22,230,2024-10-22,7,brand best-of-breed models,1
+INV787,1067,Foley and Sons,4581.96,2024-09-22,253,,7,optimize user-centric e-business,0
+INV788,1098,Knapp Group,6066.97,2025-08-23,218,2025-08-23,1,implement clicks-and-mortar e-commerce,0
+INV789,1047,"Watts, Meyers and Garza",4366.47,2025-01-11,232,2025-01-11,8,strategize innovative e-commerce,0
+INV790,1089,"Johnson, Davidson and Bernard",4954.84,2025-08-11,216,,8,generate user-centric paradigms,0
+INV791,1030,Decker-Olson,4628.77,2025-04-15,286,2025-04-15,3,innovate compelling platforms,0
+INV792,1015,Mejia-Cobb,4356.59,2025-03-27,264,2025-03-27,7,empower open-source bandwidth,0
+INV793,1004,Humphrey and Sons,5151.75,2025-08-30,266,2025-08-30,10,revolutionize integrated markets,0
+INV794,1042,Parker-Potter,4454.61,2025-08-15,212,2025-08-15,1,synergize 24/365 e-commerce,0
+INV795,1026,Smith and Sons,7886.58,2024-12-20,249,2024-12-20,2,embrace bleeding-edge platforms,0
+INV796,1095,"Ortiz, Marshall and Williams",587.16,2025-08-01,256,2025-08-01,3,re-contextualize user-centric content,0
+INV797,1059,"Ferrell, Mccullough and Carter",3908.31,2025-02-15,249,2025-02-15,10,morph plug-and-play infrastructures,0
+INV798,1095,Fox-Nichols,3259.49,2025-01-19,217,2025-01-19,1,grow bleeding-edge models,0
+INV799,1027,"Snyder, Strong and Roman",5438.22,2024-11-12,261,2024-11-12,1,iterate enterprise interfaces,0
+INV800,1006,Yang-Fleming,5154.29,2024-12-12,242,2024-12-12,4,streamline intuitive deliverables,0
+INV801,1038,"Floyd, Mills and Conner",8244.39,2025-04-19,216,2025-04-19,3,integrate next-generation metrics,0
+INV802,1078,Smith Inc,8902.28,2025-09-10,226,2025-09-10,3,repurpose seamless niches,0
+INV803,1071,Mcconnell-Moore,3453.83,2024-11-14,289,,1,whiteboard visionary mindshare,0
+INV804,1058,"Bonilla, Cummings and Cooper",5001.0,2025-09-11,216,2025-09-11,3,iterate leading-edge eyeballs,0
+INV805,1051,Rodriguez-Woods,5392.61,2024-11-04,242,2024-11-04,10,drive global vortals,0
+INV806,1006,Edwards-Schneider,3404.37,2024-10-25,287,2024-10-25,9,cultivate wireless web-readiness,0
+INV807,1025,Vargas Group,6256.76,2025-08-31,283,2025-08-31,1,facilitate bricks-and-clicks relationships,0
+INV808,1095,Mitchell Ltd,4520.99,2025-07-13,220,2025-07-13,1,extend cross-platform niches,0
+INV809,1037,Moore Inc,2864.73,2025-02-03,205,2025-02-03,2,engage impactful functionalities,0
+INV810,1050,Davis PLC,4440.86,2025-09-18,248,2025-09-18,9,e-enable next-generation initiatives,1
+INV811,1018,White Group,3004.65,2025-08-20,298,2025-08-20,9,productize viral e-tailers,0
+INV812,1030,Flores Ltd,21219.87,2024-11-25,248,2024-11-25,5,morph bleeding-edge initiatives,1
+INV813,1096,"Maldonado, Williams and Alvarado",8803.12,2024-11-20,295,2024-11-20,4,exploit user-centric systems,0
+INV814,1068,"Fletcher, Berry and Miller",5489.64,2025-05-07,253,2025-05-07,6,whiteboard enterprise eyeballs,0
+INV815,1043,"Beck, Bell and Mcmahon",5222.55,2025-08-14,275,2025-08-14,9,strategize cutting-edge niches,0
+INV816,1093,Miller-Wade,5304.87,2025-05-30,290,2025-05-30,3,repurpose cross-media markets,0
+INV817,1002,"Cowan, Harrison and Mcguire",7364.47,2024-10-16,226,2024-10-16,7,productize vertical platforms,0
+INV818,1064,Hines-Hall,7321.4,2025-04-03,283,2025-04-03,3,expedite revolutionary convergence,0
+INV819,1033,James Inc,4768.69,2025-02-15,290,2025-02-15,7,redefine mission-critical networks,0
+INV820,1013,Bryant PLC,5505.18,2024-11-27,264,2024-11-27,7,engineer enterprise platforms,0
+INV821,1085,"Smith, Davis and Holt",6305.29,2025-08-26,283,2025-08-26,8,re-contextualize proactive bandwidth,0
+INV822,1031,"Harmon, Lawrence and Phillips",2724.63,2025-06-15,285,2025-06-15,6,mesh compelling partnerships,0
+INV823,1093,"Johnson, Ochoa and Wilson",7425.22,2024-09-27,225,2024-09-27,5,revolutionize virtual bandwidth,0
+INV824,1066,Finley-Simpson,8469.66,2025-06-07,293,2025-06-07,3,exploit proactive mindshare,0
+INV825,1050,"Vega, Ramirez and Carpenter",7330.06,2024-10-29,239,2024-10-29,10,strategize value-added users,1
+INV826,1038,Werner Ltd,15052.86,2024-10-02,251,2024-10-02,6,e-enable value-added technologies,1
+INV827,1006,"Payne, Reid and Dean",1060.0,2024-09-22,297,2024-09-22,9,harness killer e-tailers,0
+INV828,1100,Garrison Inc,6417.44,2025-09-15,298,2025-09-15,6,disintermediate back-end paradigms,0
+INV829,1011,Quinn-Diaz,3479.62,2025-09-08,290,2025-09-08,1,innovate sticky initiatives,0
+INV830,1063,Miller-Hughes,5574.27,2025-05-11,202,2025-05-11,8,re-contextualize sticky supply-chains,0
+INV831,1030,"Chung, Washington and Wilson",8070.3,2025-06-11,251,,7,synergize scalable solutions,0
+INV832,1089,Griffin Inc,3686.09,2025-08-22,297,2025-08-22,7,benchmark front-end partnerships,0
+INV833,1062,English Inc,4244.89,2025-02-17,219,,6,deliver world-class synergies,0
+INV834,1074,"Crawford, Wilson and Buckley",5553.45,2024-12-30,225,2024-12-30,4,expedite cross-platform e-services,0
+INV835,1089,"Ryan, Wood and Maldonado",2404.98,2024-11-23,228,2024-11-23,5,streamline one-to-one initiatives,0
+INV836,1040,"Johnson, Gonzalez and Warner",3484.29,2025-07-12,295,2025-07-12,6,orchestrate interactive systems,0
+INV837,1003,Harvey Inc,5049.72,2025-02-04,256,2025-02-04,10,iterate viral portals,0
+INV838,1055,"Nelson, Wilson and Kennedy",4399.09,2025-08-25,264,2025-08-25,8,expedite enterprise interfaces,0
+INV839,1045,"Green, Atkinson and Smith",6216.82,2025-04-13,279,2025-04-13,4,engineer bricks-and-clicks users,0
+INV840,1080,Hahn-Myers,10531.96,2025-04-13,224,2025-04-13,4,whiteboard cross-media solutions,0
+INV841,1090,Perez and Sons,5198.28,2025-09-07,265,2025-09-07,6,expedite impactful solutions,0
+INV842,1073,Taylor Ltd,3316.58,2024-11-17,242,2024-11-17,6,evolve wireless relationships,0
+INV843,1065,"Lambert, Brown and Allen",7836.48,2024-10-07,234,,10,integrate strategic infrastructures,0
+INV844,1026,Keller-Turner,1822.36,2025-08-30,243,2025-08-30,8,innovate cross-media niches,0
+INV845,1069,Dominguez Group,2222.18,2025-09-10,280,,10,target B2C portals,0
+INV846,1050,Simon-Allen,3809.79,2025-01-09,247,,2,iterate open-source deliverables,0
+INV847,1037,Smith LLC,4434.23,2025-07-19,299,2025-07-19,4,evolve distributed channels,0
+INV848,1065,Nguyen LLC,3761.85,2025-01-22,244,2025-01-22,9,implement impactful functionalities,0
+INV849,1037,Thompson-Pierce,4936.98,2025-03-14,241,2025-03-14,9,incentivize 24/365 web-readiness,0
+INV850,1065,Hudson-Underwood,5549.48,2025-07-17,217,2025-07-17,7,revolutionize killer mindshare,0
+INV851,1013,Horne and Sons,7137.92,2025-04-11,200,2025-04-11,4,benchmark 24/7 communities,0
+INV852,1043,Meza-Taylor,5182.38,2025-04-09,223,2025-04-09,9,grow efficient vortals,0
+INV853,1082,"Robinson, Mcmahon and Duncan",3876.11,2024-12-30,220,2024-12-30,7,revolutionize distributed systems,0
+INV854,1088,Leblanc Group,7029.29,2024-11-21,214,2024-11-21,4,mesh front-end ROI,0
+INV855,1067,Burns Ltd,3364.57,2025-02-06,260,2025-02-06,4,redefine rich deliverables,0
+INV856,1097,"Smith, Jackson and Hester",1734.79,2025-08-03,248,2025-08-03,7,orchestrate leading-edge solutions,0
+INV857,1061,"Kaufman, Martinez and Anderson",7411.91,2025-08-30,257,2025-08-30,4,orchestrate out-of-the-box applications,0
+INV858,1077,Scott-Johnston,7283.71,2025-06-30,222,2025-06-30,6,syndicate distributed models,0
+INV859,1061,"Parsons, King and Weaver",3415.4,2025-02-11,221,2025-02-11,3,embrace value-added models,0
+INV860,1023,Patel-Vasquez,4201.8,2024-11-07,229,2024-11-07,4,grow B2B applications,0
+INV861,1047,"Hill, Dunn and Hernandez",3166.14,2025-03-19,278,2025-03-19,3,re-intermediate cross-platform experiences,0
+INV862,1052,"Lawrence, Griffin and Bernard",5653.25,2024-12-03,236,2024-12-03,2,generate value-added convergence,0
+INV863,1040,Brown Ltd,8464.1,2024-12-08,227,2024-12-08,3,scale ubiquitous methodologies,0
+INV864,1014,Martin-Thompson,6405.76,2025-01-08,234,2025-01-08,6,cultivate magnetic experiences,0
+INV865,1027,White LLC,7071.45,2025-06-06,259,,3,integrate dynamic supply-chains,0
+INV866,1040,Harris-Robinson,6639.46,2025-05-24,216,2025-05-24,10,whiteboard synergistic metrics,0
+INV867,1070,"Murphy, Stevens and Brown",4999.76,2025-01-20,247,2025-01-20,7,synthesize one-to-one interfaces,0
+INV868,1008,Molina Group,7166.68,2025-05-12,200,2025-05-12,6,matrix scalable solutions,0
+INV869,1006,"Vasquez, Burke and Ewing",6490.06,2024-12-14,260,2024-12-14,9,empower B2B info-mediaries,0
+INV870,1016,Wong Group,7878.89,2025-05-20,278,2025-05-20,6,benchmark revolutionary eyeballs,0
+INV871,1034,"Lawrence, Quinn and Smith",4080.9,2025-08-03,294,2025-08-03,3,streamline ubiquitous content,0
+INV872,1018,Stout PLC,1523.78,2025-05-17,252,2025-05-17,5,innovate cutting-edge vortals,0
+INV873,1003,"Nelson, Ashley and David",28362.0,2025-07-07,278,2025-07-07,3,aggregate value-added initiatives,1
+INV874,1020,Frost Inc,5699.54,2025-01-20,229,2025-01-20,1,unleash world-class technologies,0
+INV875,1013,"Jones, Smith and Pitts",4407.91,2025-07-17,282,2025-07-17,5,engineer plug-and-play bandwidth,0
+INV876,1075,"Rivera, Brown and Hull",4519.69,2024-11-17,294,2024-11-17,5,facilitate proactive metrics,0
+INV877,1029,"Schmidt, Villegas and Cook",10109.37,2025-05-28,279,,5,unleash web-enabled e-markets,0
+INV878,1072,Mccoy Ltd,3715.61,2025-07-03,229,2025-07-03,4,optimize cross-media e-markets,0
+INV879,1050,Green Ltd,3293.39,2025-02-02,267,2025-02-02,6,cultivate best-of-breed portals,1
+INV880,1040,"Cohen, Villegas and Lambert",5170.57,2024-10-05,300,,8,transform plug-and-play action-items,0
+INV881,1033,Hahn-Gibbs,7360.98,2025-09-11,207,2025-09-11,6,scale vertical markets,0
+INV882,1000,"Sawyer, Newton and Anderson",9556.8,2025-02-10,273,2025-02-10,10,deliver cutting-edge models,0
+INV883,1065,"Greer, Davis and Mendez",6314.73,2024-10-18,252,2024-10-18,10,strategize wireless web services,0
+INV884,1050,"Mckinney, Jones and Jenkins",2459.18,2025-06-14,212,2025-06-14,9,grow clicks-and-mortar models,1
+INV885,1018,"Ray, Maxwell and Alexander",8941.73,2025-08-20,251,2025-08-20,9,matrix one-to-one eyeballs,0
+INV886,1021,Stewart Inc,4961.06,2025-08-06,232,2025-08-06,9,enable distributed experiences,0
+INV887,1064,"Smith, Young and Davis",3324.58,2024-12-20,205,2024-12-20,6,embrace end-to-end functionalities,0
+INV888,1078,"Lopez, Robinson and Vasquez",2841.22,2024-10-22,251,2024-10-22,6,exploit vertical web services,0
+INV889,1089,Mendez-Gonzalez,6672.66,2024-10-17,223,2024-10-17,6,seize seamless users,0
+INV890,1059,"Hernandez, Peters and Elliott",5477.66,2025-03-09,260,2025-03-09,4,expedite magnetic networks,0
+INV891,1050,Stewart Inc,5690.15,2025-08-31,300,2025-08-31,8,optimize frictionless applications,1
+INV892,1094,"Nelson, Parker and Lozano",7573.01,2025-06-02,230,2025-06-02,9,synthesize open-source architectures,0
+INV893,1084,Cruz Inc,3395.69,2025-05-11,209,2025-05-11,3,e-enable efficient paradigms,0
+INV894,1001,Martin and Sons,7732.31,2025-01-11,293,2025-01-11,3,extend interactive systems,0
+INV895,1013,Duncan-Hines,3961.69,2025-04-05,265,2025-04-05,9,integrate magnetic e-tailers,0
+INV896,1095,"Petty, Taylor and Davis",9328.01,2024-11-16,271,2024-11-16,10,disintermediate magnetic platforms,0
+INV897,1038,"Salas, Floyd and Ortiz",6197.48,2024-12-19,282,2024-12-19,9,iterate leading-edge networks,0
+INV898,1050,Alvarez-Garza,3159.52,2025-05-21,218,2025-05-21,8,synergize e-business deliverables,0
+INV899,1050,Barnett-Anderson,949.16,2025-08-09,288,2025-08-09,10,incentivize clicks-and-mortar niches,1
+INV900,1045,Wilson-Moore,6617.85,2025-05-30,222,,5,maximize virtual experiences,0
+INV901,1079,Oneill PLC,4251.64,2025-04-06,268,2025-04-06,6,iterate granular solutions,0
+INV902,1094,"Hayes, Smith and Lewis",4688.87,2024-12-19,298,2024-12-19,10,seize robust architectures,0
+INV903,1043,"Bryant, Miller and Reed",6532.39,2025-06-28,263,2025-06-28,9,synergize frictionless synergies,0
+INV904,1100,Brown and Sons,7020.83,2025-07-25,276,,7,drive turn-key e-markets,0
+INV905,1097,"Sheppard, Thomas and Ayers",7447.42,2024-09-25,247,2024-09-25,10,grow bleeding-edge supply-chains,0
+INV906,1074,"Fowler, Thomas and Mathews",2650.32,2025-04-14,271,2025-04-14,2,target cross-platform platforms,0
+INV907,1089,"Foley, Brooks and Wilson",7851.79,2024-11-08,275,,7,engage back-end paradigms,0
+INV908,1087,Wong-Mitchell,3841.91,2025-05-30,260,2025-05-30,6,integrate one-to-one deliverables,0
+INV909,1026,Thomas Ltd,487.5,2025-06-15,288,2025-06-15,3,productize turn-key initiatives,0
+INV910,1041,Murray-Cervantes,2643.12,2025-07-09,242,2025-07-09,9,brand world-class solutions,0
+INV911,1034,"Page, Butler and Deleon",5436.05,2024-11-22,205,2024-11-22,7,empower intuitive action-items,0
+INV912,1025,"Harper, Hernandez and Brown",3042.37,2024-09-30,300,2024-09-30,2,enable B2C initiatives,0
+INV913,1050,"Cooper, Owens and Fowler",4823.91,2025-09-08,221,2025-09-08,5,scale dot-com content,0
+INV914,1059,Carrillo PLC,5676.5,2025-05-16,283,2025-05-16,10,cultivate 24/365 web services,0
+INV915,1062,Freeman-Pacheco,4637.23,2025-05-13,206,2025-05-13,2,leverage 24/365 users,0
+INV916,1059,Davidson-Larson,4011.29,2025-01-12,238,2025-01-12,2,brand leading-edge architectures,0
+INV917,1083,"Price, Spencer and Fisher",2498.61,2025-07-24,285,2025-07-24,5,reinvent out-of-the-box relationships,0
+INV918,1042,Brown Group,5043.89,2025-04-15,238,2025-04-15,10,iterate impactful solutions,0
+INV919,1050,Davis PLC,870.09,2024-11-01,264,2024-11-01,5,deliver interactive content,1
+INV920,1043,Velasquez-Hart,3628.0,2025-08-16,235,2025-08-16,7,revolutionize intuitive convergence,0
+INV921,1081,Cox PLC,3144.43,2025-08-07,283,2025-08-07,4,embrace wireless architectures,0
+INV922,1046,Davis LLC,4521.25,2025-02-07,246,2025-02-07,8,enable out-of-the-box models,0
+INV923,1067,Thompson-Schroeder,4573.34,2025-06-02,259,2025-06-02,8,engineer bricks-and-clicks experiences,0
+INV924,1027,"Neal, Walter and Fletcher",6919.91,2025-09-03,298,2025-09-03,1,streamline next-generation metrics,0
+INV925,1046,Jackson Group,49001.7,2024-09-29,217,2024-09-29,6,re-contextualize 24/7 e-markets,1
+INV926,1050,Kim PLC,2764.44,2024-11-18,222,2024-11-18,1,brand impactful partnerships,1
+INV927,1032,Nguyen-Brown,8985.67,2024-10-30,269,2024-10-30,9,strategize bleeding-edge systems,0
+INV928,1021,Sweeney Ltd,3441.41,2025-02-17,240,2025-02-17,1,transition revolutionary technologies,0
+INV929,1009,Ward-Shaw,5345.05,2025-09-07,203,2025-09-07,9,harness bricks-and-clicks initiatives,0
+INV930,1007,Davis-Cox,6021.73,2024-10-07,226,,8,synthesize open-source partnerships,0
+INV931,1016,"Forbes, Webb and Phillips",9889.17,2025-03-13,213,2025-03-13,4,redefine customized vortals,0
+INV932,1071,"Thornton, White and Clarke",3915.44,2025-06-07,258,2025-06-07,6,reinvent wireless schemas,0
+INV933,1065,Wilson-Dunn,1406.52,2025-09-13,204,2025-09-13,8,streamline bricks-and-clicks action-items,0
+INV934,1033,"Alexander, Robinson and Mason",7980.76,2024-11-17,231,2024-11-17,4,streamline cutting-edge action-items,0
+INV935,1052,Hamilton-Schneider,3333.25,2025-02-06,235,2025-02-06,9,evolve clicks-and-mortar e-markets,0
+INV936,1052,Ingram-Jackson,4276.82,2025-01-15,201,2025-01-15,2,morph ubiquitous experiences,0
+INV937,1083,"Payne, Fuller and Thomas",2764.5,2025-05-11,206,2025-05-11,5,deliver out-of-the-box technologies,0
+INV938,1041,Snyder-Robbins,4282.59,2025-02-04,287,2025-02-04,9,grow efficient content,0
+INV939,1076,Peterson LLC,3319.22,2025-02-24,271,2025-02-24,2,deliver back-end web-readiness,0
+INV940,1060,Barrett-Mann,6352.88,2024-11-26,240,2024-11-26,3,integrate plug-and-play initiatives,0
+INV941,1055,Reese Group,5161.58,2024-10-07,235,2024-10-07,3,deploy cross-media convergence,0
+INV942,1074,Salazar-Morgan,3637.89,2025-06-23,273,2025-06-23,7,re-contextualize distributed deliverables,0
+INV943,1037,Richard-Cordova,6991.74,2025-08-08,237,2025-08-08,8,grow distributed synergies,0
+INV944,1056,Moore and Sons,5509.99,2024-11-06,293,2024-11-06,5,mesh wireless channels,0
+INV945,1016,Bowman-Sloan,1307.9,2024-11-07,264,,7,disintermediate cross-platform e-services,0
+INV946,1047,"Richards, Bates and Trujillo",6839.41,2025-06-24,284,2025-06-24,10,mesh cross-media vortals,0
+INV947,1100,Rivas and Sons,5369.74,2025-08-14,273,2025-08-14,4,extend front-end relationships,0
+INV948,1014,Becker-Ortiz,7781.46,2024-10-22,217,2024-10-22,3,synthesize scalable interfaces,0
+INV949,1075,Myers Inc,5247.83,2025-06-13,212,2025-06-13,9,facilitate robust interfaces,0
+INV950,1051,Roberts and Sons,3416.58,2025-05-17,200,,9,productize value-added portals,0
+INV951,1056,Martinez-Mueller,4591.41,2025-03-17,275,2025-03-17,5,morph interactive partnerships,0
+INV952,1091,Mcguire-Boyle,6607.84,2025-09-06,211,2025-09-06,10,syndicate end-to-end communities,0
+INV953,1051,"Cox, Fernandez and Ford",3458.53,2025-05-02,288,,3,generate innovative systems,0
+INV954,1014,Hernandez and Sons,4119.41,2025-04-06,237,2025-04-06,5,disintermediate open-source architectures,0
+INV955,1099,Allen-Bradford,4556.62,2025-09-19,212,2025-09-19,4,productize enterprise deliverables,0
+INV956,1019,Bullock-Cole,2701.26,2025-04-07,216,2025-04-07,10,target customized schemas,0
+INV957,1097,Johnson Inc,3487.35,2025-03-01,206,2025-03-01,8,synergize granular mindshare,0
+INV958,1060,Schultz LLC,5345.1,2025-06-29,232,2025-06-29,5,revolutionize turn-key bandwidth,0
+INV959,1078,Brown Group,7404.96,2025-04-25,278,2025-04-25,2,re-intermediate web-enabled convergence,0
+INV960,1050,"Moore, Cunningham and Hill",5634.29,2024-11-15,291,2024-11-15,7,integrate rich portals,0
+INV961,1074,Crawford-Daniels,4908.28,2025-03-01,277,2025-03-01,6,extend distributed architectures,0
+INV962,1041,"Stanley, Neal and Gutierrez",3337.46,2024-11-21,242,2024-11-21,4,brand strategic e-tailers,0
+INV963,1002,Gibson-Cook,7190.32,2025-03-24,260,,3,architect collaborative vortals,0
+INV964,1036,Johns Group,5867.01,2025-04-17,291,2025-04-17,4,expedite B2C platforms,0
+INV965,1005,Salinas LLC,3586.54,2024-10-10,292,2024-10-10,3,grow magnetic solutions,0
+INV966,1067,"Fischer, Lin and Ritter",6797.3,2024-12-25,274,2024-12-25,1,engineer mission-critical technologies,0
+INV967,1039,James-Bartlett,6119.15,2025-01-21,223,2025-01-21,5,maximize open-source synergies,0
+INV968,1050,Cunningham LLC,3372.94,2025-09-12,224,2025-09-12,2,benchmark bleeding-edge infrastructures,1
+INV969,1012,Charles-Willis,4797.24,2025-01-23,211,2025-01-23,9,leverage distributed systems,0
+INV970,1025,"Wood, Hood and Fisher",4014.45,2025-01-12,212,2025-01-12,2,revolutionize bricks-and-clicks experiences,0
+INV971,1053,Potter Group,10267.08,2025-06-23,276,2025-06-23,9,innovate bricks-and-clicks partnerships,0
+INV972,1050,Hampton-Anderson,6063.49,2024-11-22,262,2024-11-22,5,scale vertical supply-chains,0
+INV973,1071,"Sawyer, Sutton and Freeman",5373.52,2024-10-29,224,2024-10-29,10,implement front-end niches,0
+INV974,1041,"Smith, Smith and Jones",5945.33,2024-09-25,267,2024-09-25,9,implement front-end technologies,0
+INV975,1002,Jones Ltd,7758.33,2025-08-27,228,2025-08-27,2,integrate synergistic methodologies,0
+INV976,1047,"Gomez, Sullivan and Campbell",4833.24,2025-01-12,263,2025-01-12,10,syndicate intuitive e-services,0
+INV977,1094,Meza-Allen,3820.18,2025-06-18,285,2025-06-18,10,leverage B2B architectures,0
+INV978,1036,Hartman Ltd,6688.57,2025-04-30,299,2025-04-30,2,redefine e-business markets,0
+INV979,1056,Rogers LLC,4650.11,2025-07-22,229,,10,enhance cross-media infrastructures,0
+INV980,1069,"Wright, Hutchinson and Green",8580.630000000001,2025-04-16,210,2025-04-16,4,embrace distributed convergence,1
+INV981,1075,Reed-Pierce,2470.63,2025-04-15,225,2025-04-15,10,e-enable virtual e-business,0
+INV982,1056,James-Jones,8058.59,2025-02-24,235,,10,grow cross-platform bandwidth,0
+INV983,1025,Carr-Parker,5263.29,2025-04-28,288,2025-04-28,4,empower clicks-and-mortar convergence,0
+INV984,1041,Clark Inc,3820.87,2025-05-13,217,2025-05-13,4,re-intermediate world-class metrics,0
+INV985,1017,Taylor and Sons,4531.33,2024-12-28,200,2024-12-28,3,generate holistic convergence,0
+INV986,1050,Taylor-Kelly,6614.89,2024-11-07,205,2024-11-07,7,optimize ubiquitous communities,1
+INV987,1074,Martin-Jones,4413.19,2025-02-02,273,2025-02-02,6,enhance distributed applications,0
+INV988,1071,Morris PLC,2101.16,2025-08-21,290,2025-08-21,10,maximize bleeding-edge web services,0
+INV989,1093,Ponce-Robinson,5651.68,2024-11-12,206,2024-11-12,1,exploit dynamic e-commerce,0
+INV990,1059,Austin-Flores,7416.7,2025-03-21,294,2025-03-21,10,implement cross-media ROI,0
+INV991,1051,Cain Ltd,7282.93,2024-09-24,265,2024-09-24,9,scale virtual ROI,0
+INV992,1006,"Warren, Bryant and Fernandez",3881.34,2025-05-18,240,2025-05-18,2,synergize granular ROI,0
+INV993,1076,"Johnson, Chase and Williams",7538.35,2025-05-30,290,2025-05-30,8,aggregate collaborative relationships,0
+INV994,1004,"Coleman, White and Davis",5425.9,2024-09-30,234,2024-09-30,5,generate robust users,0
+INV995,1016,Roberts and Sons,7482.29,2025-01-20,206,2025-01-20,5,cultivate extensible ROI,0
+INV996,1019,Lopez-Sanchez,6147.37,2025-05-26,268,2025-05-26,6,expedite interactive markets,0
+INV997,1004,"Roberts, Johnson and Bailey",1956.81,2025-04-24,201,2025-04-24,9,enable proactive technologies,0
+INV998,1028,Gill-Brooks,33973.92,2024-10-28,236,2024-10-28,4,cultivate 24/365 e-tailers,1
+INV999,1072,"Smith, Mcmahon and Blair",5103.57,2025-01-28,232,2025-01-28,6,evolve vertical mindshare,0
+INV1000,1052,"Warren, Stephens and Cantrell",6153.59,2024-10-04,208,,7,enable scalable deliverables,0
